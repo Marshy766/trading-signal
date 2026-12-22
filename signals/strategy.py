@@ -164,7 +164,7 @@ def raw_signal(a: Analysis, t: int, p: Params) -> tuple[str, Score | None, list[
     if abs(s.total) < p.min_score:
         return NONE, s, [f"score {s.total:+.0f} is inside the ±{p.min_score:.0f} no-trade zone"]
     if adx < p.min_adx:
-        return NONE, s, [f"ADX {adx:.0f} < {p.min_adx:.0f}: no clear trend, signals are unreliable"]
+        return NONE, s, [f"ADX {adx:.1f} < {p.min_adx:g}: no clear trend, signals are unreliable"]
     if s.total > 0:
         if rsi >= p.rsi_overbought:
             return WAIT, s, [f"bullish but RSI {rsi:.0f} is overbought; wait for a pullback"]
