@@ -118,3 +118,26 @@ def test_no_edge_on_pure_random_walk():
     se = statistics.stdev(rs) / math.sqrt(len(rs))
     assert len(rs) > 1000
     assert abs(statistics.mean(rs)) < 3 * se
+
+
+def test_risk_sizing_caps_loss_at_risk_pct(inject, monkeypatch):
+    b = flat_bars()
+    set_bar(b, S + 2, 100, 100.5, 94, 95)  # stop 95 is 5% away -> 20% of equity in the trade
+    a = analyze(b)
+    a.atr14 = [2.0] * len(b)
+    monkeypatch.setattr(backtest, "raw_signal", lambda _a, t, _p: ((LONG if t == S else NONE), None, []))
+    monkeypatch.setattr(backtest, "stop_price", lambda _a, t, side, entry, _p: (95.0, ""))
+    res = backtest.run(a, P, 0.0, (LONG,), risk_pct=1.0)
+    assert res.trades[0].reason == "stop"
+    assert res.equity[-1] == pytest.approx(0.99)  # lost exactly 1% of the account
+
+
+def test_risk_sizing_target(monkeypatch):
+    b = flat_bars()
+    set_bar(b, S + 3, 100, 112, 99.5, 111)
+    a = analyze(b)
+    a.atr14 = [2.0] * len(b)
+    monkeypatch.setattr(backtest, "raw_signal", lambda _a, t, _p: ((LONG if t == S else NONE), None, []))
+    monkeypatch.setattr(backtest, "stop_price", lambda _a, t, side, entry, _p: (95.0, ""))
+    res = backtest.run(a, P, 0.0, (LONG,), risk_pct=1.0)
+    assert res.equity[-1] == pytest.approx(1.02)  # +2R at 1% risk = +2%

@@ -33,8 +33,12 @@ def main(argv: list | None = None) -> int:
 
     cfg = json.loads(Path(args.config).read_text())
     params = Params()
-    allow_short = bool(cfg.get("allow_short", True))
-    sides = (LONG, SHORT) if allow_short else (LONG,)
+    risk_pct = float(cfg.get("risk_per_trade_pct", 1))
+    shorts = {  # per asset class; the older single "allow_short" key still works as the default
+        "crypto": bool(cfg.get("allow_short_crypto", cfg.get("allow_short", True))),
+        "stock": bool(cfg.get("allow_short_stocks", cfg.get("allow_short", True))),
+    }
+    sides = (LONG, SHORT) if any(shorts.values()) else (LONG,)
     run_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     universe = [(s, "crypto") for s in cfg.get("crypto", [])] + [(s, "stock") for s in cfg.get("stocks", [])]
@@ -53,11 +57,14 @@ def main(argv: list | None = None) -> int:
         a = analyze(bars)
         fee = cfg.get("fee_pct_crypto" if kind == "crypto" else "fee_pct_stock", 0.1) / 100
         per_year = 365 if kind == "crypto" else 252
-        res_ls = backtest.run(a, params, fee, (LONG, SHORT))
-        res_l = backtest.run(a, params, fee, (LONG,))
+        res_ls = backtest.run(a, params, fee, (LONG, SHORT), risk_pct)
+        res_l = backtest.run(a, params, fee, (LONG,), risk_pct)
+        allow_short = shorts[kind]
         active = res_ls if allow_short else res_l
         summaries[symbol] = {
             "kind": kind,
+            "shorts": allow_short,
+            "active": backtest.summary(active, per_year),
             "long_short": backtest.summary(res_ls, per_year),
             "long_only": backtest.summary(res_l, per_year),
         }
@@ -65,7 +72,7 @@ def main(argv: list | None = None) -> int:
 
         call = make_call(a, kind, params)
         if call.action == SHORT and not allow_short:
-            call.reasons.insert(0, f"bearish setup (score {call.score:+.0f}); shorting is off, so avoid buying")
+            call.reasons.insert(0, f"bearish setup (score {call.score:+.0f}); shorts are off for {kind}s, so avoid buying")
             call.action, call.entry = NONE, None
         if call.action in (LONG, SHORT):
             call.track_record = backtest.trade_stats([t for t in active.trades if t.side == call.action])
@@ -75,10 +82,9 @@ def main(argv: list | None = None) -> int:
     pooled = backtest.trade_stats(all_trades)
     pooled["by_side"] = {s: backtest.trade_stats([t for t in all_trades if t.side == s]) for s in sides}
 
-    view = {sym: {**s, "long_short": s["long_short"] if allow_short else s["long_only"]} for sym, s in summaries.items()}
-    settings = {k: cfg.get(k) for k in ("risk_per_trade_pct", "fee_pct_crypto", "fee_pct_stock")}
-    settings["allow_short"] = allow_short
-    md = report.markdown(run_date, calls, view, pooled, errors, settings)
+    settings = {k: cfg.get(k) for k in ("fee_pct_crypto", "fee_pct_stock")}
+    settings.update(risk_per_trade_pct=risk_pct, shorts=shorts)
+    md = report.markdown(run_date, calls, summaries, pooled, errors, settings)
     if args.demo:
         md = "> **DEMO: synthetic random-walk data, not real prices. Do not trade on this.**\n\n" + md
 

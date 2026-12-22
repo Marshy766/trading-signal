@@ -5,6 +5,10 @@ Crypto: Binance public market data (no API key), with Yahoo (e.g. BTC-USD) as fa
 because Binance blocks some regions such as the US (where GitHub Actions runs).
 
 Only fully closed daily candles are returned. Signals are computed on closed bars.
+
+Yahoo answers HTTP 429 to plain Python clients from cloud servers such as GitHub Actions,
+but serves requests whose TLS handshake looks like a browser. If the optional curl_cffi
+package is installed (see requirements.txt), Yahoo requests go through it.
 """
 
 from __future__ import annotations
@@ -17,6 +21,11 @@ import urllib.request
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any
+
+try:
+    from curl_cffi import requests as _browser_http
+except ImportError:  # optional: the standard library is used instead
+    _browser_http = None
 
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 YAHOO_HOSTS = ("https://query1.finance.yahoo.com", "https://query2.finance.yahoo.com")
@@ -84,6 +93,31 @@ def _get_json(url: str, retries: int = 3, timeout: float = 20.0) -> Any:
     raise DataError(f"{url.split('?')[0]}: {last}")
 
 
+_browser_session = None
+
+
+def _get_json_browser(url: str, retries: int = 3, timeout: float = 20.0) -> Any:
+    """Like _get_json, but with a Chrome-like TLS fingerprint (curl_cffi)."""
+    global _browser_session
+    if _browser_http is None:
+        return _get_json(url, retries, timeout)
+    if _browser_session is None:
+        _browser_session = _browser_http.Session(impersonate="chrome")
+    last = ""
+    for attempt in range(retries):
+        try:
+            resp = _browser_session.get(url, timeout=timeout)
+            if resp.status_code == 200:
+                return resp.json()
+            last = f"HTTP {resp.status_code}"
+            if resp.status_code in (400, 403, 404, 451):
+                break
+        except Exception as exc:  # noqa: BLE001  curl_cffi's exception classes differ between versions
+            last = f"{type(exc).__name__}: {exc}"
+        time.sleep(1.5 * (attempt + 1))
+    raise DataError(f"{url.split('?')[0]}: {last}")
+
+
 # ---------------------------------------------------------------- Yahoo
 
 
@@ -137,7 +171,7 @@ def fetch_yahoo(symbol: str, years: float) -> Bars:
     errors = []
     for host in YAHOO_HOSTS:
         try:
-            payload = _get_json(f"{host}/v8/finance/chart/{urllib.parse.quote(symbol)}?{params}")
+            payload = _get_json_browser(f"{host}/v8/finance/chart/{urllib.parse.quote(symbol)}?{params}")
             return parse_yahoo(symbol, payload, time.time())
         except DataError as exc:
             errors.append(str(exc))

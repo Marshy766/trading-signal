@@ -42,7 +42,7 @@ def markdown(run_date: str, calls: list, summaries: dict, pooled: dict, errors: 
         (
             "Signals from daily-candle technical analysis. They are probabilities, not certainties, and this is "
             "not financial advice. Check the backtest section before trusting any call. Risk a fixed small amount "
-            f"per trade: position size = account × {settings['risk_per_trade_pct']}% ÷ (entry − stop)."
+            f"per trade: position size = account × {settings['risk_per_trade_pct']:g}% ÷ (entry − stop)."
         ),
         "",
         "## Calls",
@@ -103,11 +103,8 @@ def markdown(run_date: str, calls: list, summaries: dict, pooled: dict, errors: 
         (
             "Entry at the next open, stop/target fixed at signal time, stop assumed hit first when both are touched, "
             f"{settings['fee_pct_crypto']}% (crypto) / {settings['fee_pct_stock']}% (stocks) cost per side. "
-            + (
-                "Long and short trades. Long-only results are in latest.json."
-                if settings["allow_short"]
-                else "Long trades only (shorting is off in config.json)."
-            )
+            f"Crypto: {_sides_text(settings['shorts']['crypto'])}. Stocks: {_sides_text(settings['shorts']['stock'])}. "
+            f"Returns assume each trade risks {settings['risk_per_trade_pct']:g}% of the account, as above."
         ),
         "",
         (
@@ -117,7 +114,7 @@ def markdown(run_date: str, calls: list, summaries: dict, pooled: dict, errors: 
         "|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for sym, s in summaries.items():
-        both = s["long_short"]
+        both = s["active"]
         if not both.get("trades"):
             lines.append(f"| {sym} | {both.get('from', '-')}→{both.get('to', '-')} | 0 | - | - | - | - | - | - | - | - |")
             continue
@@ -133,19 +130,25 @@ def markdown(run_date: str, calls: list, summaries: dict, pooled: dict, errors: 
             (
                 f"All assets pooled: {pooled['trades']} trades, {pooled['win_rate']:.0f}% win rate, "
                 f"{pooled['avg_r']:+.2f}R average per trade, profit factor {_num(pooled['profit_factor'])}. "
-                f"Longs: {_side(pooled, LONG)}." + (f" Shorts: {_side(pooled, SHORT)}." if settings["allow_short"] else "")
+                f"Longs: {_side(pooled, LONG)}."
+                + (f" Shorts: {_side(pooled, SHORT)}." if any(settings["shorts"].values()) else "")
             ),
             "",
             (
                 "Reading this: R is profit or loss divided by the amount risked (entry to stop), after costs. "
                 "Average R above zero means the calls made money. With the 2R target, the break-even win rate is "
-                "about 33% if every trade ends at the stop or target 1. If the strategy return trails buy & hold, "
-                "the calls mainly help by cutting drawdowns, not by making more money. Under about 30 trades, "
-                "win rates are mostly noise."
+                "about 33% if every trade ends at the stop or target 1. Buy & hold keeps 100% of the money in all "
+                "the time. The strategy risks a small slice per trade and often sits out, so it usually makes less "
+                "in strong bull markets and loses much less in crashes. Under about 30 trades, win rates are mostly "
+                "noise."
             ),
             "",
         ]
     return "\n".join(lines)
+
+
+def _sides_text(shorts: bool) -> str:
+    return "long and short trades" if shorts else "long trades only (shorts are off in config.json)"
 
 
 def _side(pooled: dict, side: str) -> str:

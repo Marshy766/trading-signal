@@ -55,3 +55,82 @@ def test_demo_run_writes_reports(tmp_path):
     data = json.loads((tmp_path / "r" / "demo-latest.json").read_text())
     assert len(data["calls"]) == 3
     assert all(c["action"] != "SHORT" for c in data["calls"])
+
+
+def test_shorts_can_be_off_for_stocks_only(tmp_path):
+    cfg = tmp_path / "config.json"
+    cfg.write_text(
+        json.dumps(
+            {"crypto": ["A", "B", "C"], "stocks": ["D", "E", "F"], "allow_short_crypto": True, "allow_short_stocks": False}
+        )
+    )
+    assert main(["--demo", "--config", str(cfg), "--out", str(tmp_path / "r")]) == 0
+    data = json.loads((tmp_path / "r" / "demo-latest.json").read_text())
+    kinds = {sym: s["kind"] for sym, s in data["backtest"].items()}
+    for s in data["backtest"].values():
+        assert s["shorts"] == (s["kind"] == "crypto")
+        assert s["active"] == (s["long_short"] if s["shorts"] else s["long_only"])
+    assert all(c["action"] != "SHORT" for c in data["calls"] if kinds[c["symbol"]] == "stock")
+
+
+class _FakeResp:
+    def __init__(self, status, payload=None):
+        self.status_code, self._payload = status, payload
+
+    def json(self):
+        return self._payload
+
+
+def test_yahoo_uses_browser_client_and_retries(monkeypatch):
+    from signals import data
+
+    calls = []
+
+    class FakeSession:
+        def __init__(self, impersonate):
+            assert impersonate == "chrome"
+
+        def get(self, url, timeout):
+            calls.append(url)
+            return _FakeResp(429) if len(calls) == 1 else _FakeResp(200, {"ok": 1})
+
+    class FakeModule:
+        Session = FakeSession
+
+    monkeypatch.setattr(data, "_browser_http", FakeModule)
+    monkeypatch.setattr(data, "_browser_session", None)
+    monkeypatch.setattr(data.time, "sleep", lambda s: None)
+    assert data._get_json_browser("https://example/x?a=1") == {"ok": 1}
+    assert len(calls) == 2
+
+
+def test_yahoo_browser_client_gives_up_on_404(monkeypatch):
+    from signals import data
+
+    class FakeSession:
+        def __init__(self, impersonate):
+            pass
+
+        def get(self, url, timeout):
+            return _FakeResp(404)
+
+    class FakeModule:
+        Session = FakeSession
+
+    monkeypatch.setattr(data, "_browser_http", FakeModule)
+    monkeypatch.setattr(data, "_browser_session", None)
+    monkeypatch.setattr(data.time, "sleep", lambda s: None)
+    try:
+        data._get_json_browser("https://example/BAD?a=1")
+    except data.DataError as exc:
+        assert "HTTP 404" in str(exc)
+    else:
+        raise AssertionError("expected DataError")
+
+
+def test_yahoo_falls_back_to_stdlib_without_curl_cffi(monkeypatch):
+    from signals import data
+
+    monkeypatch.setattr(data, "_browser_http", None)
+    monkeypatch.setattr(data, "_get_json", lambda url, retries, timeout: {"via": "urllib"})
+    assert data._get_json_browser("https://example/x") == {"via": "urllib"}

@@ -1,0 +1,1 @@
+curl_cffi==0.17.1  # browser-like requests; Yahoo rate-limits plain Python clients on GitHub servers
