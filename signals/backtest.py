@@ -10,7 +10,9 @@ Rules, chosen to be conservative:
   * Exits: stop, target 1, time limit (max_hold bars, at the close), or an
     opposite signal (at the next open).
   * Fees/slippage are charged on both entry and exit.
-  * One position per asset, 100% of the asset's equity, no leverage.
+  * One position per asset, no leverage. With risk_pct set, each position is sized so that
+    hitting the stop loses risk_pct of equity (the sizing rule printed in the report);
+    otherwise 100% of equity goes into every trade.
 """
 
 from __future__ import annotations
@@ -49,7 +51,7 @@ class Result:
     skipped: int = 0
 
 
-def run(a: Analysis, p: Params, fee: float, sides: Iterable[str] = (LONG, SHORT)) -> Result:
+def run(a: Analysis, p: Params, fee: float, sides: Iterable[str] = (LONG, SHORT), risk_pct: float | None = None) -> Result:
     sides = tuple(sides)
     b = a.bars
     n = len(b)
@@ -63,18 +65,19 @@ def run(a: Analysis, p: Params, fee: float, sides: Iterable[str] = (LONG, SHORT)
     equity = 1.0
     pos: Trade | None = None
     pos_index = 0
-    pos_equity = 0.0  # equity at entry, after the entry fee
+    pos_equity = 0.0  # equity just before entry
+    alloc = 1.0  # fraction of equity in the position
     exit_next_open = False
 
     def close_trade(j: int, price: float, reason: str) -> None:
         nonlocal equity, pos
         assert pos is not None
         direction = 1 if pos.side == LONG else -1
-        equity = pos_equity * _value(pos.side, pos.entry, price) * (1 - fee)
         risk = abs(pos.entry - pos.stop)
         pos.exit_date, pos.exit, pos.reason = b.dates[j], price, reason
         pos.bars = j - pos_index + 1
         pos.ret_pct = 100 * (_value(pos.side, pos.entry, price) * (1 - fee) ** 2 - 1)
+        equity = pos_equity * (1 + alloc * pos.ret_pct / 100)
         pos.r = (direction * (price - pos.entry) - fee * (pos.entry + price)) / risk
         res.trades.append(pos)
         pos = None
@@ -102,7 +105,8 @@ def run(a: Analysis, p: Params, fee: float, sides: Iterable[str] = (LONG, SHORT)
             else:
                 pos = Trade(side, b.dates[t], b.dates[j], o, stop, target)
                 pos_index = j
-                pos_equity = equity * (1 - fee)
+                pos_equity = equity
+                alloc = 1.0 if risk_pct is None else min(1.0, (risk_pct / 100) / (abs(o - stop) / o))
 
         # 3) Manage the open position inside this bar.
         if pos is not None:
@@ -125,7 +129,10 @@ def run(a: Analysis, p: Params, fee: float, sides: Iterable[str] = (LONG, SHORT)
                 if signals[j] == opposite:
                     exit_next_open = True
 
-        mark = pos_equity * _value(pos.side, pos.entry, c) if pos is not None else equity
+        if pos is not None:
+            mark = pos_equity * (1 + alloc * (_value(pos.side, pos.entry, c) * (1 - fee) - 1))
+        else:
+            mark = equity
         res.equity.append(mark)
         res.dates.append(b.dates[j])
 
