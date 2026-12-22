@@ -1,0 +1,49 @@
+name: Daily signals
+
+on:
+  schedule:
+    # 00:30 UTC: the crypto daily candle has just closed and US stocks closed a few hours earlier.
+    - cron: "30 0 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-signals
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Tests
+        run: |
+          pip install pytest
+          python -m pytest -q
+
+      - name: Generate signals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python -m signals
+
+      # Runs even if the step above failed (e.g. Telegram rejected the message), so the report is kept.
+      # A failed run still shows as failed, and GitHub emails the repo owner about it.
+      - name: Commit report
+        if: always()
+        run: |
+          [ -d reports ] || exit 0
+          git config user.name "signals-bot"
+          git config user.email "signals-bot@users.noreply.github.com"
+          git add reports/
+          git diff --cached --quiet || git commit -m "Daily signals $(date -u +%F)"
+          git push

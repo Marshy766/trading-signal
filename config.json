@@ -1,0 +1,9 @@
+{
+  "crypto": ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE"],
+  "stocks": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD"],
+  "history_years": 6,
+  "fee_pct_crypto": 0.10,
+  "fee_pct_stock": 0.05,
+  "risk_per_trade_pct": 1,
+  "allow_short": true
+}
