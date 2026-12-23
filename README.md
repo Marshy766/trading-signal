@@ -75,6 +75,9 @@ before and after. Tuning them until the past looks great overfits the rules, and
 ## Limits
 
 - Daily candles only, so this suits swing trades that last days to weeks, not intraday trading.
+- New listings need 221 trading days of history (mainly for the 200-day average) before they get a call. Until
+  then they show as "too new to score". After that, their own backtest record stays small for a long time,
+  so their calls rely on how the rules did on the other assets.
 - Technical analysis has no information about news, earnings, or listings and delistings.
 - A good backtest does not guarantee future results. Under about 30 trades, win rates are mostly noise.
 - Yahoo's endpoint is unofficial and sometimes rate-limits. Failed assets are listed in the report.

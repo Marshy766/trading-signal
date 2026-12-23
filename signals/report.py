@@ -9,7 +9,7 @@ import urllib.parse
 import urllib.request
 from dataclasses import asdict
 
-from .strategy import LONG, SHORT, WAIT, Call, fmt
+from .strategy import LONG, MIN_HISTORY, SHORT, WAIT, Call, fmt
 
 SIDE_EMOJI = {LONG: "🟢", SHORT: "🔴", WAIT: "🟡"}
 
@@ -192,9 +192,15 @@ def short_text(run_date: str, calls: list, errors: dict | None = None) -> str:
     avoid = [c for c in idle if c.reasons and c.reasons[0].startswith(AVOID_BUYING)]
     if avoid:
         lines.append("⛔ Avoid buying (bearish, stock shorts are off): " + ", ".join(_scored(c) for c in avoid))
-    rest = [c for c in idle if c not in avoid]
+    too_new = [c for c in idle if c.score is None and c.history_days is not None and c.history_days < MIN_HISTORY]
+    rest = [c for c in idle if c not in avoid and c not in too_new]
     if rest:
         lines.append("⚪ No trade today (needs score ±50 and a clear trend): " + ", ".join(_scored(c) for c in rest))
+    if too_new:
+        lines.append(
+            f"⏳ Too new to score (needs {MIN_HISTORY} trading days): "
+            + ", ".join(f"{c.symbol} {c.history_days} days" for c in too_new)
+        )
     if errors:
         lines.append("⚠️ No data for: " + ", ".join(errors))
     lines.append(f"Not financial advice. Full report and backtest: {report_url()}")

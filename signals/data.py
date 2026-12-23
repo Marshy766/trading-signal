@@ -228,8 +228,9 @@ def fetch(symbol: str, kind: str, years: float) -> Bars:
         bars.symbol = base
     else:
         bars = fetch_yahoo(symbol.upper(), years)
-    if len(bars) < 260:
-        raise DataError(f"{symbol}: only {len(bars)} daily bars, need at least 260 for the 200-day indicators")
+    if len(bars) == 0:
+        raise DataError(f"{symbol}: no closed daily bars")
+    # Short histories (new listings) are allowed: the strategy reports them as "not enough history".
     return bars
 
 

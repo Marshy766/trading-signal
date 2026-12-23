@@ -44,3 +44,4 @@ def test_short_history_gives_no_trade():
     bars = make_bars("X", n=WARMUP - 10, seed=2)
     call = make_call(analyze(bars), "stock", Params())
     assert call.action == "NO TRADE" and call.score is None
+    assert call.reasons[0] == f"not enough history yet: {WARMUP - 10} of {WARMUP + 1} trading days"

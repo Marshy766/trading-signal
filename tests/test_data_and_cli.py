@@ -175,3 +175,30 @@ def test_short_policy_leaves_other_calls_alone():
         c = _call(action, score)
         apply_short_policy(c, allow_short=allow)
         assert c.action == action
+
+
+def test_new_listing_is_too_new_not_a_data_error(tmp_path, monkeypatch):
+    """An asset with 22 days of history (like a fresh IPO) gets a 'too new' line instead of an error."""
+    import signals.__main__ as cli
+    from signals import report
+    from signals.strategy import Call
+    from signals.synthetic import make_bars
+
+    monkeypatch.setattr(cli, "fetch", lambda sym, kind, years: make_bars(sym, n=22 if sym == "NEWCO" else 1500, seed=3))
+    cfg = tmp_path / "config.json"
+    cfg.write_text(json.dumps({"crypto": [], "stocks": ["OLDCO", "NEWCO"], "allow_short_stocks": False}))
+    assert cli.main(["--no-notify", "--config", str(cfg), "--out", str(tmp_path / "r")]) == 0
+
+    data = json.loads((tmp_path / "r" / "latest.json").read_text())
+    assert data["errors"] == {}
+    new = next(c for c in data["calls"] if c["symbol"] == "NEWCO")
+    assert new["action"] == "NO TRADE" and new["score"] is None and new["history_days"] == 22
+    assert new["reasons"][0] == "not enough history yet: 22 of 221 trading days"
+    assert data["backtest"]["NEWCO"]["active"]["trades"] == 0
+
+    md = (tmp_path / "r" / "latest.md").read_text()
+    assert "| NEWCO |" in md and "not enough history yet: 22 of 221 trading days" in md
+
+    text = report.short_text(data["date"], [Call(**c) for c in data["calls"]], data["errors"])
+    assert "⏳ Too new to score (needs 221 trading days): NEWCO 22 days" in text
+    assert "No data for" not in text
