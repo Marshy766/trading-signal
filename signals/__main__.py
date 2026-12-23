@@ -17,10 +17,20 @@ from pathlib import Path
 
 from . import backtest, report
 from .data import DataError, fetch
-from .strategy import LONG, NONE, SHORT, Params, analyze, make_call
+from .strategy import LONG, NONE, SHORT, WAIT, Params, analyze, make_call
 from .synthetic import make_bars
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def apply_short_policy(call, allow_short: bool) -> None:
+    """With shorts off, every bearish call (SHORT, or WAIT for a bounce to short) becomes "avoid buying"."""
+    if allow_short or call.action not in (SHORT, WAIT) or call.score is None or call.score >= 0:
+        return
+    call.reasons.insert(0, f"bearish setup (score {call.score:+.0f}); shorts are off for {call.kind}s, so avoid buying")
+    call.action = NONE
+    call.entry = call.entry_max = call.stop = call.target1 = call.target2 = call.risk_pct = None
+    call.stop_note = ""
 
 
 def main(argv: list | None = None) -> int:
@@ -71,9 +81,7 @@ def main(argv: list | None = None) -> int:
         all_trades += active.trades
 
         call = make_call(a, kind, params)
-        if call.action == SHORT and not allow_short:
-            call.reasons.insert(0, f"bearish setup (score {call.score:+.0f}); shorts are off for {kind}s, so avoid buying")
-            call.action, call.entry = NONE, None
+        apply_short_policy(call, allow_short)
         if call.action in (LONG, SHORT):
             call.track_record = backtest.trade_stats([t for t in active.trades if t.side == call.action])
         calls.append(call)
