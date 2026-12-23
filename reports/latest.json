@@ -586,7 +586,7 @@
         "win_rate": 37.0,
         "avg_r": 0.05,
         "profit_factor": 1.08,
-        "avg_bars": 14.5
+        "avg_bars": 14.4
       }
     },
     {
@@ -668,6 +668,841 @@
         "OBV above its 20-day average (volume favours buyers)"
       ],
       "track_record": null
+    },
+    {
+      "symbol": "AMT",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "LONG",
+      "close": 199.07000732421875,
+      "score": 97.5,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.97,
+        "breakout": 0.92,
+        "volume": 1.0
+      },
+      "rsi": 68.0,
+      "adx": 18.5,
+      "atr_pct": 2.1,
+      "entry": 199.07000732421875,
+      "entry_max": 201.1392916089324,
+      "stop": 190.79287018536408,
+      "stop_note": "2 ATR below entry",
+      "target1": 215.6242816019281,
+      "target2": 223.90141874078276,
+      "risk_pct": 4.16,
+      "support": [
+        197.00999450683594,
+        196.0800018310547
+      ],
+      "resistance": [
+        202.5
+      ],
+      "reasons": [
+        "price above the 200-day SMA (178.42)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram positive and rising",
+        "OBV above its 20-day average (volume favours buyers)",
+        "resistance at 202.50 sits before target 1"
+      ],
+      "track_record": {
+        "trades": 20,
+        "win_rate": 35.0,
+        "avg_r": -0.1,
+        "profit_factor": 0.85,
+        "avg_bars": 13.9
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "LONG",
+      "close": 399.7900085449219,
+      "score": 79.7,
+      "components": {
+        "trend": 0.5,
+        "momentum": 0.99,
+        "breakout": 1.0,
+        "volume": 1.0
+      },
+      "rsi": 69.4,
+      "adx": 19.2,
+      "atr_pct": 4.6,
+      "entry": 399.7900085449219,
+      "entry_max": 409.03788883068825,
+      "stop": 365.81085765131843,
+      "stop_note": "below swing low 369.51",
+      "target1": 467.74831033212877,
+      "target2": 501.7274612257322,
+      "risk_pct": 8.5,
+      "support": [
+        398.5899963378906,
+        394.6499938964844
+      ],
+      "resistance": [
+        404.79998779296875,
+        405.8599853515625
+      ],
+      "reasons": [
+        "price above the 200-day SMA (368.59)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "closed above the prior 20-day high (breakout)",
+        "closed above the upper Bollinger Band (stretched)",
+        "OBV above its 20-day average (volume favours buyers)",
+        "resistance at 404.80 sits before target 1"
+      ],
+      "track_record": {
+        "trades": 44,
+        "win_rate": 43.2,
+        "avg_r": 0.39,
+        "profit_factor": 1.69,
+        "avg_bars": 13.6
+      }
+    },
+    {
+      "symbol": "NFLX",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 63.06999969482422,
+      "score": 13.6,
+      "components": {
+        "trend": -1.0,
+        "momentum": 0.79,
+        "breakout": 1.0,
+        "volume": 1.0
+      },
+      "rsi": 57.2,
+      "adx": 18.7,
+      "atr_pct": 3.2,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        62.709999084472656,
+        61.900001525878906
+      ],
+      "resistance": [
+        64.55999755859375,
+        65.08000183105469
+      ],
+      "reasons": [
+        "score +14 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (77.45)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "closed above the prior 20-day high (breakout)",
+        "closed above the upper Bollinger Band (stretched)",
+        "OBV above its 20-day average (volume favours buyers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "PLTR",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "LONG",
+      "close": 207.0399932861328,
+      "score": 99.4,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.98,
+        "breakout": 1.0,
+        "volume": 1.0
+      },
+      "rsi": 68.8,
+      "adx": 18.2,
+      "atr_pct": 4.3,
+      "entry": 207.0399932861328,
+      "entry_max": 211.4722899856127,
+      "stop": 183.0370788788018,
+      "stop_note": "below swing low 184.81",
+      "target1": 255.04582210079485,
+      "target2": 279.0487365081259,
+      "risk_pct": 11.59,
+      "support": [
+        202.6300048828125,
+        198.8800048828125
+      ],
+      "resistance": [
+        212.94000244140625
+      ],
+      "reasons": [
+        "price above the 200-day SMA (158.11)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram positive and rising",
+        "closed above the prior 20-day high (breakout)",
+        "closed above the upper Bollinger Band (stretched)",
+        "OBV above its 20-day average (volume favours buyers)",
+        "resistance at 212.94 sits before target 1"
+      ],
+      "track_record": {
+        "trades": 33,
+        "win_rate": 54.5,
+        "avg_r": 0.41,
+        "profit_factor": 1.87,
+        "avg_bars": 13.5
+      }
+    },
+    {
+      "symbol": "COIN",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 96.83000183105469,
+      "score": -57.5,
+      "components": {
+        "trend": -1.0,
+        "momentum": -0.14,
+        "breakout": -0.16,
+        "volume": -1.0
+      },
+      "rsi": 41.4,
+      "adx": 42.7,
+      "atr_pct": 7.5,
+      "entry": null,
+      "entry_max": 93.18326786178504,
+      "stop": 113.17869480841098,
+      "stop_note": "above swing high 111.72",
+      "target1": 64.1326158763421,
+      "target2": 47.78392289898581,
+      "risk_pct": 16.88,
+      "support": [
+        94.87999725341797,
+        90.31999969482422
+      ],
+      "resistance": [
+        111.72000122070312,
+        113.62000274658203
+      ],
+      "reasons": [
+        "bearish setup (score -58); shorts are off for stocks, so avoid buying",
+        "price below the 200-day SMA (165.08)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "OBV below its 20-day average (volume favours sellers)",
+        "support at 94.88 sits before target 1"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "MSTR",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 57.97999954223633,
+      "score": -73.3,
+      "components": {
+        "trend": -1.0,
+        "momentum": -0.32,
+        "breakout": -0.68,
+        "volume": -1.0
+      },
+      "rsi": 30.6,
+      "adx": 48.0,
+      "atr_pct": 10.8,
+      "entry": null,
+      "entry_max": 54.85632974327431,
+      "stop": 72.3494663937059,
+      "stop_note": "above swing high 71.10",
+      "target1": 29.241065839297192,
+      "target2": 14.871598987827625,
+      "risk_pct": 24.78,
+      "support": [
+        51.650001525878906
+      ],
+      "resistance": [
+        70.37000274658203,
+        71.0999984741211
+      ],
+      "reasons": [
+        "bearish setup (score -73); shorts are off for stocks, so avoid buying",
+        "price below the 200-day SMA (125.44)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "OBV below its 20-day average (volume favours sellers)",
+        "support at 51.65 sits before target 1"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "ORCL",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 120.9800033569336,
+      "score": 14.2,
+      "components": {
+        "trend": -1.0,
+        "momentum": 0.83,
+        "breakout": 0.97,
+        "volume": 1.0
+      },
+      "rsi": 59.7,
+      "adx": 19.7,
+      "atr_pct": 5.7,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        118.69999694824219,
+        114.5
+      ],
+      "resistance": [
+        122.76000213623047,
+        127.36000061035156
+      ],
+      "reasons": [
+        "score +14 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (148.58)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "OBV above its 20-day average (volume favours buyers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "CRM",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "WAIT",
+      "close": 155.35000610351562,
+      "score": -93.4,
+      "components": {
+        "trend": -1.0,
+        "momentum": -0.83,
+        "breakout": -0.92,
+        "volume": -1.0
+      },
+      "rsi": 22.8,
+      "adx": 42.0,
+      "atr_pct": 4.8,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        155.14999389648438,
+        153.52999877929688
+      ],
+      "resistance": [
+        156.47999572753906,
+        163.52000427246094
+      ],
+      "reasons": [
+        "bearish but RSI 23 is oversold; wait for a bounce",
+        "price below the 200-day SMA (196.40)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "INTC",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 59.20000076293945,
+      "score": 16.8,
+      "components": {
+        "trend": -0.5,
+        "momentum": 0.65,
+        "breakout": 0.36,
+        "volume": 1.0
+      },
+      "rsi": 49.3,
+      "adx": 26.4,
+      "atr_pct": 6.8,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        54.599998474121094,
+        51.5099983215332
+      ],
+      "resistance": [
+        59.77000045776367,
+        63.91999816894531
+      ],
+      "reasons": [
+        "score +17 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (88.65)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "OBV above its 20-day average (volume favours buyers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "MU",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 800.0,
+      "score": -2.3,
+      "components": {
+        "trend": -0.5,
+        "momentum": 0.57,
+        "breakout": 0.53,
+        "volume": -1.0
+      },
+      "rsi": 54.1,
+      "adx": 19.9,
+      "atr_pct": 7.8,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        774.7999877929688,
+        760.010009765625
+      ],
+      "resistance": [
+        804.0,
+        818.6699829101562
+      ],
+      "reasons": [
+        "score -2 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (804.57)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and falling",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "JPM",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 305.92999267578125,
+      "score": -31.7,
+      "components": {
+        "trend": -0.5,
+        "momentum": -0.62,
+        "breakout": -0.15,
+        "volume": 1.0
+      },
+      "rsi": 42.6,
+      "adx": 32.4,
+      "atr_pct": 2.3,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        304.260009765625,
+        298.7200012207031
+      ],
+      "resistance": [
+        308.8800048828125,
+        309.17999267578125
+      ],
+      "reasons": [
+        "score -32 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (325.78)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV above its 20-day average (volume favours buyers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "V",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "LONG",
+      "close": 432.70001220703125,
+      "score": 70.1,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.29,
+        "breakout": 0.56,
+        "volume": 1.0
+      },
+      "rsi": 57.6,
+      "adx": 20.4,
+      "atr_pct": 1.9,
+      "entry": 432.70001220703125,
+      "entry_max": 436.8157071433197,
+      "stop": 421.7237171426721,
+      "stop_note": "below swing low 423.37",
+      "target1": 454.6526023357495,
+      "target2": 465.62889740010866,
+      "risk_pct": 2.54,
+      "support": [
+        430.989990234375,
+        423.3699951171875
+      ],
+      "resistance": [
+        441.489990234375,
+        442.2300109863281
+      ],
+      "reasons": [
+        "price above the 200-day SMA (359.93)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV above its 20-day average (volume favours buyers)",
+        "resistance at 441.49 sits before target 1"
+      ],
+      "track_record": {
+        "trades": 31,
+        "win_rate": 45.2,
+        "avg_r": 0.05,
+        "profit_factor": 1.09,
+        "avg_bars": 15.5
+      }
+    },
+    {
+      "symbol": "LLY",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 1314.469970703125,
+      "score": -4.0,
+      "components": {
+        "trend": 1.0,
+        "momentum": -0.7,
+        "breakout": -0.65,
+        "volume": -1.0
+      },
+      "rsi": 37.9,
+      "adx": 22.5,
+      "atr_pct": 2.6,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        1292.6500244140625,
+        1257.6199951171875
+      ],
+      "resistance": [
+        1321.2099609375,
+        1333.219970703125
+      ],
+      "reasons": [
+        "score -4 is inside the \u00b150 no-trade zone",
+        "price above the 200-day SMA (1,153)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "UNH",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 348.7300109863281,
+      "score": -10.5,
+      "components": {
+        "trend": -0.5,
+        "momentum": 0.55,
+        "breakout": 0.15,
+        "volume": -1.0
+      },
+      "rsi": 43.3,
+      "adx": 29.9,
+      "atr_pct": 3.2,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        327.5,
+        326.5
+      ],
+      "resistance": [
+        348.95001220703125,
+        352.6099853515625
+      ],
+      "reasons": [
+        "score -10 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (374.96)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram positive and rising",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "XOM",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 155.89999389648438,
+      "score": -7.5,
+      "components": {
+        "trend": 0.0,
+        "momentum": -0.59,
+        "breakout": 0.0,
+        "volume": 1.0
+      },
+      "rsi": 44.8,
+      "adx": 25.0,
+      "atr_pct": 2.3,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        155.85000610351562,
+        155.69000244140625
+      ],
+      "resistance": [
+        156.6699981689453,
+        156.92999267578125
+      ],
+      "reasons": [
+        "score -8 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (157.55)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV above its 20-day average (volume favours buyers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "COST",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 1030.56005859375,
+      "score": 1.5,
+      "components": {
+        "trend": 1.0,
+        "momentum": -0.64,
+        "breakout": -0.47,
+        "volume": -1.0
+      },
+      "rsi": 41.7,
+      "adx": 28.2,
+      "atr_pct": 1.9,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        1028.43994140625,
+        1021.4500122070312
+      ],
+      "resistance": [
+        1031.27001953125,
+        1035.8199462890625
+      ],
+      "reasons": [
+        "score +2 is inside the \u00b150 no-trade zone",
+        "price above the 200-day SMA (986.16)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "WMT",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 121.66000366210938,
+      "score": -19.9,
+      "components": {
+        "trend": 0.5,
+        "momentum": -0.63,
+        "breakout": -0.55,
+        "volume": -1.0
+      },
+      "rsi": 42.1,
+      "adx": 21.0,
+      "atr_pct": 2.1,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        121.62000274658203,
+        121.37999725341797
+      ],
+      "resistance": [
+        122.27999877929688,
+        122.4000015258789
+      ],
+      "reasons": [
+        "score -20 is inside the \u00b150 no-trade zone",
+        "price above the 200-day SMA (118.84)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "BA",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 161.17999267578125,
+      "score": -28.8,
+      "components": {
+        "trend": -1.0,
+        "momentum": 0.12,
+        "breakout": -0.11,
+        "volume": 1.0
+      },
+      "rsi": 47.1,
+      "adx": 30.8,
+      "atr_pct": 3.1,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        155.55999755859375,
+        147.97000122070312
+      ],
+      "resistance": [
+        165.00999450683594,
+        168.88999938964844
+      ],
+      "reasons": [
+        "score -29 is inside the \u00b150 no-trade zone",
+        "price below the 200-day SMA (204.34)",
+        "50-day EMA below 200-day SMA (death-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV above its 20-day average (volume favours buyers)"
+      ],
+      "track_record": null
+    },
+    {
+      "symbol": "DIS",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "LONG",
+      "close": 130.72999572753906,
+      "score": 71.8,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.35,
+        "breakout": 0.57,
+        "volume": 1.0
+      },
+      "rsi": 60.9,
+      "adx": 41.9,
+      "atr_pct": 2.2,
+      "entry": 130.72999572753906,
+      "entry_max": 132.1886719047765,
+      "stop": 123.00652586699564,
+      "stop_note": "below swing low 123.59",
+      "target1": 146.1769354486259,
+      "target2": 153.90040530916932,
+      "risk_pct": 5.91,
+      "support": [
+        123.58999633789062,
+        123.37000274658203
+      ],
+      "resistance": [
+        133.88999938964844,
+        134.38999938964844
+      ],
+      "reasons": [
+        "price above the 200-day SMA (106.45)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV above its 20-day average (volume favours buyers)",
+        "resistance at 133.89 sits before target 1"
+      ],
+      "track_record": {
+        "trades": 17,
+        "win_rate": 47.1,
+        "avg_r": 0.46,
+        "profit_factor": 1.93,
+        "avg_bars": 14.4
+      }
+    },
+    {
+      "symbol": "KO",
+      "kind": "stock",
+      "date": "2026-12-21",
+      "action": "NO TRADE",
+      "close": 92.77999877929688,
+      "score": -3.9,
+      "components": {
+        "trend": 1.0,
+        "momentum": -0.67,
+        "breakout": -0.69,
+        "volume": -1.0
+      },
+      "rsi": 39.9,
+      "adx": 21.5,
+      "atr_pct": 1.7,
+      "entry": null,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
+      "support": [
+        92.48999786376953,
+        91.69000244140625
+      ],
+      "resistance": [
+        93.0,
+        93.61000061035156
+      ],
+      "reasons": [
+        "score -4 is inside the \u00b150 no-trade zone",
+        "price above the 200-day SMA (85.47)",
+        "50-day EMA above 200-day SMA (golden-cross regime)",
+        "MACD histogram negative and rising",
+        "OBV below its 20-day average (volume favours sellers)"
+      ],
+      "track_record": null
     }
   ],
   "backtest": {
@@ -675,29 +1510,29 @@
       "kind": "crypto",
       "shorts": true,
       "active": {
-        "trades": 83,
-        "win_rate": 43.4,
-        "avg_r": 0.16,
-        "profit_factor": 1.3,
-        "avg_bars": 14.4,
-        "from": "2021-08-01",
+        "trades": 82,
+        "win_rate": 43.9,
+        "avg_r": 0.17,
+        "profit_factor": 1.33,
+        "avg_bars": 14.5,
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
-        "return_pct": 13.0,
-        "cagr_pct": 2.3,
+        "return_pct": 14.0,
+        "cagr_pct": 2.5,
         "max_dd_pct": -10.2,
-        "bh_return_pct": 15.9,
-        "bh_cagr_pct": 2.8,
+        "bh_return_pct": 20.5,
+        "bh_cagr_pct": 3.5,
         "bh_max_dd_pct": -76.6,
-        "exposure_pct": 60.7,
+        "exposure_pct": 60.5,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
-            "trades": 44,
-            "win_rate": 45.5,
-            "avg_r": 0.23,
-            "profit_factor": 1.43,
-            "avg_bars": 14.6
+            "trades": 43,
+            "win_rate": 46.5,
+            "avg_r": 0.25,
+            "profit_factor": 1.49,
+            "avg_bars": 14.8
           },
           "SHORT": {
             "trades": 39,
@@ -708,36 +1543,36 @@
           }
         },
         "exits": {
-          "target": 26,
-          "stop": 40,
-          "time": 16,
+          "target": 25,
+          "stop": 39,
+          "time": 17,
           "opposite signal": 1
         }
       },
       "long_short": {
-        "trades": 83,
-        "win_rate": 43.4,
-        "avg_r": 0.16,
-        "profit_factor": 1.3,
-        "avg_bars": 14.4,
-        "from": "2021-08-01",
+        "trades": 82,
+        "win_rate": 43.9,
+        "avg_r": 0.17,
+        "profit_factor": 1.33,
+        "avg_bars": 14.5,
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
-        "return_pct": 13.0,
-        "cagr_pct": 2.3,
+        "return_pct": 14.0,
+        "cagr_pct": 2.5,
         "max_dd_pct": -10.2,
-        "bh_return_pct": 15.9,
-        "bh_cagr_pct": 2.8,
+        "bh_return_pct": 20.5,
+        "bh_cagr_pct": 3.5,
         "bh_max_dd_pct": -76.6,
-        "exposure_pct": 60.7,
+        "exposure_pct": 60.5,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
-            "trades": 44,
-            "win_rate": 45.5,
-            "avg_r": 0.23,
-            "profit_factor": 1.43,
-            "avg_bars": 14.6
+            "trades": 43,
+            "win_rate": 46.5,
+            "avg_r": 0.25,
+            "profit_factor": 1.49,
+            "avg_bars": 14.8
           },
           "SHORT": {
             "trades": 39,
@@ -748,42 +1583,42 @@
           }
         },
         "exits": {
-          "target": 26,
-          "stop": 40,
-          "time": 16,
+          "target": 25,
+          "stop": 39,
+          "time": 17,
           "opposite signal": 1
         }
       },
       "long_only": {
-        "trades": 44,
-        "win_rate": 45.5,
-        "avg_r": 0.23,
-        "profit_factor": 1.43,
-        "avg_bars": 14.6,
-        "from": "2021-08-01",
+        "trades": 43,
+        "win_rate": 46.5,
+        "avg_r": 0.25,
+        "profit_factor": 1.49,
+        "avg_bars": 14.8,
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
-        "return_pct": 9.9,
-        "cagr_pct": 1.8,
+        "return_pct": 10.9,
+        "cagr_pct": 1.9,
         "max_dd_pct": -5.6,
-        "bh_return_pct": 15.9,
-        "bh_cagr_pct": 2.8,
+        "bh_return_pct": 20.5,
+        "bh_cagr_pct": 3.5,
         "bh_max_dd_pct": -76.6,
-        "exposure_pct": 32.5,
+        "exposure_pct": 32.3,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
-            "trades": 44,
-            "win_rate": 45.5,
-            "avg_r": 0.23,
-            "profit_factor": 1.43,
-            "avg_bars": 14.6
+            "trades": 43,
+            "win_rate": 46.5,
+            "avg_r": 0.25,
+            "profit_factor": 1.49,
+            "avg_bars": 14.8
           }
         },
         "exits": {
-          "target": 15,
-          "stop": 21,
-          "time": 8,
+          "target": 14,
+          "stop": 20,
+          "time": 9,
           "opposite signal": 0
         }
       }
@@ -797,14 +1632,14 @@
         "avg_r": 0.23,
         "profit_factor": 1.51,
         "avg_bars": 16.3,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 18.4,
         "cagr_pct": 3.2,
         "max_dd_pct": -6.2,
-        "bh_return_pct": -38.9,
-        "bh_cagr_pct": -8.7,
+        "bh_return_pct": -39.5,
+        "bh_cagr_pct": -8.9,
         "bh_max_dd_pct": -79.3,
         "exposure_pct": 62.9,
         "skipped_gaps": 0,
@@ -814,7 +1649,7 @@
             "win_rate": 45.9,
             "avg_r": 0.19,
             "profit_factor": 1.38,
-            "avg_bars": 14.4
+            "avg_bars": 14.3
           },
           "SHORT": {
             "trades": 39,
@@ -837,14 +1672,14 @@
         "avg_r": 0.23,
         "profit_factor": 1.51,
         "avg_bars": 16.3,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 18.4,
         "cagr_pct": 3.2,
         "max_dd_pct": -6.2,
-        "bh_return_pct": -38.9,
-        "bh_cagr_pct": -8.7,
+        "bh_return_pct": -39.5,
+        "bh_cagr_pct": -8.9,
         "bh_max_dd_pct": -79.3,
         "exposure_pct": 62.9,
         "skipped_gaps": 0,
@@ -854,7 +1689,7 @@
             "win_rate": 45.9,
             "avg_r": 0.19,
             "profit_factor": 1.38,
-            "avg_bars": 14.4
+            "avg_bars": 14.3
           },
           "SHORT": {
             "trades": 39,
@@ -876,17 +1711,17 @@
         "win_rate": 45.9,
         "avg_r": 0.19,
         "profit_factor": 1.38,
-        "avg_bars": 14.4,
-        "from": "2021-08-01",
+        "avg_bars": 14.3,
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 7.0,
         "cagr_pct": 1.3,
         "max_dd_pct": -4.3,
-        "bh_return_pct": -38.9,
-        "bh_cagr_pct": -8.7,
+        "bh_return_pct": -39.5,
+        "bh_cagr_pct": -8.9,
         "bh_max_dd_pct": -79.3,
-        "exposure_pct": 27.0,
+        "exposure_pct": 26.9,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
@@ -894,7 +1729,7 @@
             "win_rate": 45.9,
             "avg_r": 0.19,
             "profit_factor": 1.38,
-            "avg_bars": 14.4
+            "avg_bars": 14.3
           }
         },
         "exits": {
@@ -914,14 +1749,14 @@
         "avg_r": 0.22,
         "profit_factor": 1.45,
         "avg_bars": 14.9,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 17.9,
         "cagr_pct": 3.1,
         "max_dd_pct": -7.9,
-        "bh_return_pct": 64.4,
-        "bh_cagr_pct": 9.7,
+        "bh_return_pct": 76.8,
+        "bh_cagr_pct": 11.1,
         "bh_max_dd_pct": -96.3,
         "exposure_pct": 58.1,
         "skipped_gaps": 0,
@@ -954,14 +1789,14 @@
         "avg_r": 0.22,
         "profit_factor": 1.45,
         "avg_bars": 14.9,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 17.9,
         "cagr_pct": 3.1,
         "max_dd_pct": -7.9,
-        "bh_return_pct": 64.4,
-        "bh_cagr_pct": 9.7,
+        "bh_return_pct": 76.8,
+        "bh_cagr_pct": 11.1,
         "bh_max_dd_pct": -96.3,
         "exposure_pct": 58.1,
         "skipped_gaps": 0,
@@ -994,14 +1829,14 @@
         "avg_r": 0.26,
         "profit_factor": 1.49,
         "avg_bars": 12.3,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 11.2,
         "cagr_pct": 2.0,
         "max_dd_pct": -6.1,
-        "bh_return_pct": 64.4,
-        "bh_cagr_pct": 9.7,
+        "bh_return_pct": 76.8,
+        "bh_cagr_pct": 11.1,
         "bh_max_dd_pct": -96.3,
         "exposure_pct": 26.2,
         "skipped_gaps": 0,
@@ -1031,14 +1866,14 @@
         "avg_r": 0.05,
         "profit_factor": 1.09,
         "avg_bars": 13.4,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 3.9,
         "cagr_pct": 0.7,
         "max_dd_pct": -12.3,
-        "bh_return_pct": 38.8,
-        "bh_cagr_pct": 6.3,
+        "bh_return_pct": 38.7,
+        "bh_cagr_pct": 6.2,
         "bh_max_dd_pct": -69.9,
         "exposure_pct": 59.0,
         "skipped_gaps": 0,
@@ -1071,14 +1906,14 @@
         "avg_r": 0.05,
         "profit_factor": 1.09,
         "avg_bars": 13.4,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 3.9,
         "cagr_pct": 0.7,
         "max_dd_pct": -12.3,
-        "bh_return_pct": 38.8,
-        "bh_cagr_pct": 6.3,
+        "bh_return_pct": 38.7,
+        "bh_cagr_pct": 6.2,
         "bh_max_dd_pct": -69.9,
         "exposure_pct": 59.0,
         "skipped_gaps": 0,
@@ -1111,14 +1946,14 @@
         "avg_r": 0.09,
         "profit_factor": 1.15,
         "avg_bars": 12.4,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 4.0,
         "cagr_pct": 0.7,
         "max_dd_pct": -7.6,
-        "bh_return_pct": 38.8,
-        "bh_cagr_pct": 6.3,
+        "bh_return_pct": 38.7,
+        "bh_cagr_pct": 6.2,
         "bh_max_dd_pct": -69.9,
         "exposure_pct": 30.9,
         "skipped_gaps": 0,
@@ -1148,16 +1983,16 @@
         "avg_r": -0.06,
         "profit_factor": 0.89,
         "avg_bars": 14.6,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": -5.3,
         "cagr_pct": -1.0,
         "max_dd_pct": -18.3,
-        "bh_return_pct": 4.5,
-        "bh_cagr_pct": 0.8,
+        "bh_return_pct": 7.6,
+        "bh_cagr_pct": 1.4,
         "bh_max_dd_pct": -79.3,
-        "exposure_pct": 56.2,
+        "exposure_pct": 56.3,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
@@ -1188,16 +2023,16 @@
         "avg_r": -0.06,
         "profit_factor": 0.89,
         "avg_bars": 14.6,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": -5.3,
         "cagr_pct": -1.0,
         "max_dd_pct": -18.3,
-        "bh_return_pct": 4.5,
-        "bh_cagr_pct": 0.8,
+        "bh_return_pct": 7.6,
+        "bh_cagr_pct": 1.4,
         "bh_max_dd_pct": -79.3,
-        "exposure_pct": 56.2,
+        "exposure_pct": 56.3,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
@@ -1228,14 +2063,14 @@
         "avg_r": -0.2,
         "profit_factor": 0.7,
         "avg_bars": 14.1,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": -6.9,
         "cagr_pct": -1.3,
         "max_dd_pct": -12.5,
-        "bh_return_pct": 4.5,
-        "bh_cagr_pct": 0.8,
+        "bh_return_pct": 7.6,
+        "bh_cagr_pct": 1.4,
         "bh_max_dd_pct": -79.3,
         "exposure_pct": 25.0,
         "skipped_gaps": 0,
@@ -1265,16 +2100,16 @@
         "avg_r": 0.1,
         "profit_factor": 1.21,
         "avg_bars": 16.4,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 7.7,
         "cagr_pct": 1.4,
         "max_dd_pct": -9.5,
-        "bh_return_pct": -75.3,
-        "bh_cagr_pct": -22.8,
+        "bh_return_pct": -74.9,
+        "bh_cagr_pct": -22.6,
         "bh_max_dd_pct": -90.6,
-        "exposure_pct": 64.8,
+        "exposure_pct": 64.9,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
@@ -1305,16 +2140,16 @@
         "avg_r": 0.1,
         "profit_factor": 1.21,
         "avg_bars": 16.4,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": 7.7,
         "cagr_pct": 1.4,
         "max_dd_pct": -9.5,
-        "bh_return_pct": -75.3,
-        "bh_cagr_pct": -22.8,
+        "bh_return_pct": -74.9,
+        "bh_cagr_pct": -22.6,
         "bh_max_dd_pct": -90.6,
-        "exposure_pct": 64.8,
+        "exposure_pct": 64.9,
         "skipped_gaps": 0,
         "by_side": {
           "LONG": {
@@ -1345,14 +2180,14 @@
         "avg_r": -0.23,
         "profit_factor": 0.67,
         "avg_bars": 11.3,
-        "from": "2021-08-01",
+        "from": "2021-08-02",
         "to": "2026-12-22",
         "years": 5.4,
         "return_pct": -7.6,
         "cagr_pct": -1.5,
         "max_dd_pct": -9.9,
-        "bh_return_pct": -75.3,
-        "bh_cagr_pct": -22.8,
+        "bh_return_pct": -74.9,
+        "bh_cagr_pct": -22.6,
         "bh_max_dd_pct": -90.6,
         "exposure_pct": 19.0,
         "skipped_gaps": 0,
@@ -1382,13 +2217,13 @@
         "avg_r": 0.18,
         "profit_factor": 1.28,
         "avg_bars": 14.7,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 5.1,
         "cagr_pct": 1.0,
         "max_dd_pct": -9.2,
-        "bh_return_pct": 55.7,
+        "bh_return_pct": 55.9,
         "bh_cagr_pct": 9.1,
         "bh_max_dd_pct": -25.4,
         "exposure_pct": 49.2,
@@ -1415,13 +2250,13 @@
         "avg_r": 0.02,
         "profit_factor": 1.03,
         "avg_bars": 14.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": -1.9,
         "cagr_pct": -0.4,
         "max_dd_pct": -11.5,
-        "bh_return_pct": 55.7,
+        "bh_return_pct": 55.9,
         "bh_cagr_pct": 9.1,
         "bh_max_dd_pct": -25.4,
         "exposure_pct": 62.5,
@@ -1455,13 +2290,13 @@
         "avg_r": 0.18,
         "profit_factor": 1.28,
         "avg_bars": 14.7,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 5.1,
         "cagr_pct": 1.0,
         "max_dd_pct": -9.2,
-        "bh_return_pct": 55.7,
+        "bh_return_pct": 55.9,
         "bh_cagr_pct": 9.1,
         "bh_max_dd_pct": -25.4,
         "exposure_pct": 49.2,
@@ -1492,16 +2327,16 @@
         "avg_r": 0.41,
         "profit_factor": 1.82,
         "avg_bars": 14.4,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 16.1,
         "cagr_pct": 3.0,
         "max_dd_pct": -5.4,
-        "bh_return_pct": 70.1,
+        "bh_return_pct": 69.9,
         "bh_cagr_pct": 11.0,
         "bh_max_dd_pct": -35.6,
-        "exposure_pct": 42.7,
+        "exposure_pct": 42.8,
         "skipped_gaps": 3,
         "by_side": {
           "LONG": {
@@ -1525,13 +2360,13 @@
         "avg_r": 0.3,
         "profit_factor": 1.56,
         "avg_bars": 14.0,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 15.8,
         "cagr_pct": 2.9,
         "max_dd_pct": -6.3,
-        "bh_return_pct": 70.1,
+        "bh_return_pct": 69.9,
         "bh_cagr_pct": 11.0,
         "bh_max_dd_pct": -35.6,
         "exposure_pct": 57.7,
@@ -1565,16 +2400,16 @@
         "avg_r": 0.41,
         "profit_factor": 1.82,
         "avg_bars": 14.4,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 16.1,
         "cagr_pct": 3.0,
         "max_dd_pct": -5.4,
-        "bh_return_pct": 70.1,
+        "bh_return_pct": 69.9,
         "bh_cagr_pct": 11.0,
         "bh_max_dd_pct": -35.6,
-        "exposure_pct": 42.7,
+        "exposure_pct": 42.8,
         "skipped_gaps": 3,
         "by_side": {
           "LONG": {
@@ -1598,60 +2433,60 @@
       "shorts": false,
       "active": {
         "trades": 40,
-        "win_rate": 40.0,
-        "avg_r": 0.3,
-        "profit_factor": 1.51,
+        "win_rate": 42.5,
+        "avg_r": 0.46,
+        "profit_factor": 1.81,
         "avg_bars": 15.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
-        "return_pct": 9.5,
-        "cagr_pct": 1.8,
-        "max_dd_pct": -5.0,
-        "bh_return_pct": 125.9,
-        "bh_cagr_pct": 17.3,
+        "return_pct": 16.4,
+        "cagr_pct": 3.0,
+        "max_dd_pct": -6.2,
+        "bh_return_pct": 127.7,
+        "bh_cagr_pct": 17.5,
         "bh_max_dd_pct": -33.4,
         "exposure_pct": 47.6,
         "skipped_gaps": 4,
         "by_side": {
           "LONG": {
             "trades": 40,
-            "win_rate": 40.0,
-            "avg_r": 0.3,
-            "profit_factor": 1.51,
+            "win_rate": 42.5,
+            "avg_r": 0.46,
+            "profit_factor": 1.81,
             "avg_bars": 15.3
           }
         },
         "exits": {
           "target": 13,
-          "stop": 20,
-          "time": 5,
+          "stop": 19,
+          "time": 6,
           "opposite signal": 2
         }
       },
       "long_short": {
         "trades": 55,
-        "win_rate": 38.2,
-        "avg_r": 0.19,
-        "profit_factor": 1.32,
+        "win_rate": 40.0,
+        "avg_r": 0.3,
+        "profit_factor": 1.52,
         "avg_bars": 14.7,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
-        "return_pct": 7.5,
-        "cagr_pct": 1.4,
-        "max_dd_pct": -6.4,
-        "bh_return_pct": 125.9,
-        "bh_cagr_pct": 17.3,
+        "return_pct": 14.3,
+        "cagr_pct": 2.7,
+        "max_dd_pct": -7.6,
+        "bh_return_pct": 127.7,
+        "bh_cagr_pct": 17.5,
         "bh_max_dd_pct": -33.4,
         "exposure_pct": 62.8,
         "skipped_gaps": 7,
         "by_side": {
           "LONG": {
             "trades": 40,
-            "win_rate": 40.0,
-            "avg_r": 0.3,
-            "profit_factor": 1.51,
+            "win_rate": 42.5,
+            "avg_r": 0.46,
+            "profit_factor": 1.81,
             "avg_bars": 15.3
           },
           "SHORT": {
@@ -1664,41 +2499,41 @@
         },
         "exits": {
           "target": 16,
-          "stop": 28,
-          "time": 8,
+          "stop": 27,
+          "time": 9,
           "opposite signal": 3
         }
       },
       "long_only": {
         "trades": 40,
-        "win_rate": 40.0,
-        "avg_r": 0.3,
-        "profit_factor": 1.51,
+        "win_rate": 42.5,
+        "avg_r": 0.46,
+        "profit_factor": 1.81,
         "avg_bars": 15.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
-        "return_pct": 9.5,
-        "cagr_pct": 1.8,
-        "max_dd_pct": -5.0,
-        "bh_return_pct": 125.9,
-        "bh_cagr_pct": 17.3,
+        "return_pct": 16.4,
+        "cagr_pct": 3.0,
+        "max_dd_pct": -6.2,
+        "bh_return_pct": 127.7,
+        "bh_cagr_pct": 17.5,
         "bh_max_dd_pct": -33.4,
         "exposure_pct": 47.6,
         "skipped_gaps": 4,
         "by_side": {
           "LONG": {
             "trades": 40,
-            "win_rate": 40.0,
-            "avg_r": 0.3,
-            "profit_factor": 1.51,
+            "win_rate": 42.5,
+            "avg_r": 0.46,
+            "profit_factor": 1.81,
             "avg_bars": 15.3
           }
         },
         "exits": {
           "target": 13,
-          "stop": 20,
-          "time": 5,
+          "stop": 19,
+          "time": 6,
           "opposite signal": 2
         }
       }
@@ -1712,16 +2547,16 @@
         "avg_r": 0.14,
         "profit_factor": 1.23,
         "avg_bars": 14.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 4.4,
         "cagr_pct": 0.9,
         "max_dd_pct": -6.0,
-        "bh_return_pct": 36.0,
+        "bh_return_pct": 36.1,
         "bh_cagr_pct": 6.2,
         "bh_max_dd_pct": -37.6,
-        "exposure_pct": 37.7,
+        "exposure_pct": 37.8,
         "skipped_gaps": 2,
         "by_side": {
           "LONG": {
@@ -1745,13 +2580,13 @@
         "avg_r": 0.22,
         "profit_factor": 1.37,
         "avg_bars": 14.0,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 11.6,
         "cagr_pct": 2.2,
         "max_dd_pct": -8.3,
-        "bh_return_pct": 36.0,
+        "bh_return_pct": 36.1,
         "bh_cagr_pct": 6.2,
         "bh_max_dd_pct": -37.6,
         "exposure_pct": 59.8,
@@ -1785,16 +2620,16 @@
         "avg_r": 0.14,
         "profit_factor": 1.23,
         "avg_bars": 14.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 4.4,
         "cagr_pct": 0.9,
         "max_dd_pct": -6.0,
-        "bh_return_pct": 36.0,
+        "bh_return_pct": 36.1,
         "bh_cagr_pct": 6.2,
         "bh_max_dd_pct": -37.6,
-        "exposure_pct": 37.7,
+        "exposure_pct": 37.8,
         "skipped_gaps": 2,
         "by_side": {
           "LONG": {
@@ -1822,16 +2657,16 @@
         "avg_r": 0.39,
         "profit_factor": 1.79,
         "avg_bars": 13.7,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 15.4,
         "cagr_pct": 2.8,
         "max_dd_pct": -6.3,
-        "bh_return_pct": 369.1,
-        "bh_cagr_pct": 35.4,
+        "bh_return_pct": 338.1,
+        "bh_cagr_pct": 33.6,
         "bh_max_dd_pct": -66.4,
-        "exposure_pct": 40.6,
+        "exposure_pct": 40.7,
         "skipped_gaps": 8,
         "by_side": {
           "LONG": {
@@ -1855,14 +2690,14 @@
         "avg_r": 0.33,
         "profit_factor": 1.62,
         "avg_bars": 13.2,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 18.9,
         "cagr_pct": 3.5,
         "max_dd_pct": -8.7,
-        "bh_return_pct": 369.1,
-        "bh_cagr_pct": 35.4,
+        "bh_return_pct": 338.1,
+        "bh_cagr_pct": 33.6,
         "bh_max_dd_pct": -66.4,
         "exposure_pct": 54.4,
         "skipped_gaps": 11,
@@ -1895,16 +2730,16 @@
         "avg_r": 0.39,
         "profit_factor": 1.79,
         "avg_bars": 13.7,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 15.4,
         "cagr_pct": 2.8,
         "max_dd_pct": -6.3,
-        "bh_return_pct": 369.1,
-        "bh_cagr_pct": 35.4,
+        "bh_return_pct": 338.1,
+        "bh_cagr_pct": 33.6,
         "bh_max_dd_pct": -66.4,
-        "exposure_pct": 40.6,
+        "exposure_pct": 40.7,
         "skipped_gaps": 8,
         "by_side": {
           "LONG": {
@@ -1932,14 +2767,14 @@
         "avg_r": -0.14,
         "profit_factor": 0.8,
         "avg_bars": 13.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": -3.7,
         "cagr_pct": -0.7,
         "max_dd_pct": -6.6,
-        "bh_return_pct": 2.2,
-        "bh_cagr_pct": 0.4,
+        "bh_return_pct": 0.1,
+        "bh_cagr_pct": 0.0,
         "bh_max_dd_pct": -73.0,
         "exposure_pct": 27.0,
         "skipped_gaps": 4,
@@ -1965,14 +2800,14 @@
         "avg_r": -0.24,
         "profit_factor": 0.66,
         "avg_bars": 14.1,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": -11.3,
         "cagr_pct": -2.3,
         "max_dd_pct": -14.8,
-        "bh_return_pct": 2.2,
-        "bh_cagr_pct": 0.4,
+        "bh_return_pct": 0.1,
+        "bh_cagr_pct": 0.0,
         "bh_max_dd_pct": -73.0,
         "exposure_pct": 52.8,
         "skipped_gaps": 5,
@@ -2005,14 +2840,14 @@
         "avg_r": -0.14,
         "profit_factor": 0.8,
         "avg_bars": 13.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": -3.7,
         "cagr_pct": -0.7,
         "max_dd_pct": -6.6,
-        "bh_return_pct": 2.2,
-        "bh_cagr_pct": 0.4,
+        "bh_return_pct": 0.1,
+        "bh_cagr_pct": 0.0,
         "bh_max_dd_pct": -73.0,
         "exposure_pct": 27.0,
         "skipped_gaps": 4,
@@ -2042,14 +2877,14 @@
         "avg_r": 0.03,
         "profit_factor": 1.05,
         "avg_bars": 14.9,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 1.2,
         "cagr_pct": 0.2,
         "max_dd_pct": -7.2,
-        "bh_return_pct": 53.1,
-        "bh_cagr_pct": 8.7,
+        "bh_return_pct": 53.4,
+        "bh_cagr_pct": 8.8,
         "bh_max_dd_pct": -55.7,
         "exposure_pct": 37.2,
         "skipped_gaps": 4,
@@ -2075,16 +2910,16 @@
         "avg_r": -0.06,
         "profit_factor": 0.9,
         "avg_bars": 14.9,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": -3.2,
         "cagr_pct": -0.6,
         "max_dd_pct": -8.7,
-        "bh_return_pct": 53.1,
-        "bh_cagr_pct": 8.7,
+        "bh_return_pct": 53.4,
+        "bh_cagr_pct": 8.8,
         "bh_max_dd_pct": -55.7,
-        "exposure_pct": 60.3,
+        "exposure_pct": 60.4,
         "skipped_gaps": 5,
         "by_side": {
           "LONG": {
@@ -2115,14 +2950,14 @@
         "avg_r": 0.03,
         "profit_factor": 1.05,
         "avg_bars": 14.9,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 1.2,
         "cagr_pct": 0.2,
         "max_dd_pct": -7.2,
-        "bh_return_pct": 53.1,
-        "bh_cagr_pct": 8.7,
+        "bh_return_pct": 53.4,
+        "bh_cagr_pct": 8.8,
         "bh_max_dd_pct": -55.7,
         "exposure_pct": 37.2,
         "skipped_gaps": 4,
@@ -2151,15 +2986,15 @@
         "win_rate": 37.0,
         "avg_r": 0.05,
         "profit_factor": 1.08,
-        "avg_bars": 14.5,
-        "from": "2021-11-08",
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 2.1,
         "cagr_pct": 0.4,
         "max_dd_pct": -8.3,
-        "bh_return_pct": 109.8,
-        "bh_cagr_pct": 15.6,
+        "bh_return_pct": 112.5,
+        "bh_cagr_pct": 15.9,
         "bh_max_dd_pct": -74.4,
         "exposure_pct": 30.4,
         "skipped_gaps": 3,
@@ -2169,7 +3004,7 @@
             "win_rate": 37.0,
             "avg_r": 0.05,
             "profit_factor": 1.08,
-            "avg_bars": 14.5
+            "avg_bars": 14.4
           }
         },
         "exits": {
@@ -2184,17 +3019,17 @@
         "win_rate": 38.8,
         "avg_r": 0.01,
         "profit_factor": 1.02,
-        "avg_bars": 13.5,
-        "from": "2021-11-08",
+        "avg_bars": 13.4,
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 1.1,
         "cagr_pct": 0.2,
         "max_dd_pct": -9.5,
-        "bh_return_pct": 109.8,
-        "bh_cagr_pct": 15.6,
+        "bh_return_pct": 112.5,
+        "bh_cagr_pct": 15.9,
         "bh_max_dd_pct": -74.4,
-        "exposure_pct": 51.4,
+        "exposure_pct": 51.3,
         "skipped_gaps": 7,
         "by_side": {
           "LONG": {
@@ -2202,7 +3037,7 @@
             "win_rate": 37.0,
             "avg_r": 0.05,
             "profit_factor": 1.08,
-            "avg_bars": 14.5
+            "avg_bars": 14.4
           },
           "SHORT": {
             "trades": 22,
@@ -2224,15 +3059,15 @@
         "win_rate": 37.0,
         "avg_r": 0.05,
         "profit_factor": 1.08,
-        "avg_bars": 14.5,
-        "from": "2021-11-08",
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 2.1,
         "cagr_pct": 0.4,
         "max_dd_pct": -8.3,
-        "bh_return_pct": 109.8,
-        "bh_cagr_pct": 15.6,
+        "bh_return_pct": 112.5,
+        "bh_cagr_pct": 15.9,
         "bh_max_dd_pct": -74.4,
         "exposure_pct": 30.4,
         "skipped_gaps": 3,
@@ -2242,7 +3077,7 @@
             "win_rate": 37.0,
             "avg_r": 0.05,
             "profit_factor": 1.08,
-            "avg_bars": 14.5
+            "avg_bars": 14.4
           }
         },
         "exits": {
@@ -2262,16 +3097,16 @@
         "avg_r": 0.13,
         "profit_factor": 1.22,
         "avg_bars": 13.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 5.1,
         "cagr_pct": 1.0,
-        "max_dd_pct": -9.8,
-        "bh_return_pct": 93.7,
-        "bh_cagr_pct": 13.8,
+        "max_dd_pct": -9.9,
+        "bh_return_pct": 94.4,
+        "bh_cagr_pct": 13.9,
         "bh_max_dd_pct": -44.3,
-        "exposure_pct": 42.6,
+        "exposure_pct": 42.5,
         "skipped_gaps": 2,
         "by_side": {
           "LONG": {
@@ -2295,14 +3130,14 @@
         "avg_r": 0.09,
         "profit_factor": 1.14,
         "avg_bars": 13.5,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 3.8,
         "cagr_pct": 0.7,
-        "max_dd_pct": -11.4,
-        "bh_return_pct": 93.7,
-        "bh_cagr_pct": 13.8,
+        "max_dd_pct": -11.5,
+        "bh_return_pct": 94.4,
+        "bh_cagr_pct": 13.9,
         "bh_max_dd_pct": -44.3,
         "exposure_pct": 59.8,
         "skipped_gaps": 4,
@@ -2335,16 +3170,16 @@
         "avg_r": 0.13,
         "profit_factor": 1.22,
         "avg_bars": 13.3,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 5.1,
         "cagr_pct": 1.0,
-        "max_dd_pct": -9.8,
-        "bh_return_pct": 93.7,
-        "bh_cagr_pct": 13.8,
+        "max_dd_pct": -9.9,
+        "bh_return_pct": 94.4,
+        "bh_cagr_pct": 13.9,
         "bh_max_dd_pct": -44.3,
-        "exposure_pct": 42.6,
+        "exposure_pct": 42.5,
         "skipped_gaps": 2,
         "by_side": {
           "LONG": {
@@ -2372,16 +3207,16 @@
         "avg_r": 0.03,
         "profit_factor": 1.04,
         "avg_bars": 10.8,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 0.6,
         "cagr_pct": 0.1,
         "max_dd_pct": -7.2,
-        "bh_return_pct": 266.7,
-        "bh_cagr_pct": 29.0,
+        "bh_return_pct": 227.9,
+        "bh_cagr_pct": 26.2,
         "bh_max_dd_pct": -65.4,
-        "exposure_pct": 28.6,
+        "exposure_pct": 28.7,
         "skipped_gaps": 6,
         "by_side": {
           "LONG": {
@@ -2405,16 +3240,16 @@
         "avg_r": -0.12,
         "profit_factor": 0.83,
         "avg_bars": 12.9,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": -6.2,
         "cagr_pct": -1.3,
         "max_dd_pct": -9.0,
-        "bh_return_pct": 266.7,
-        "bh_cagr_pct": 29.0,
+        "bh_return_pct": 227.9,
+        "bh_cagr_pct": 26.2,
         "bh_max_dd_pct": -65.4,
-        "exposure_pct": 52.1,
+        "exposure_pct": 52.2,
         "skipped_gaps": 13,
         "by_side": {
           "LONG": {
@@ -2445,16 +3280,16 @@
         "avg_r": 0.03,
         "profit_factor": 1.04,
         "avg_bars": 10.8,
-        "from": "2021-11-08",
+        "from": "2021-11-09",
         "to": "2026-12-21",
         "years": 5.1,
         "return_pct": 0.6,
         "cagr_pct": 0.1,
         "max_dd_pct": -7.2,
-        "bh_return_pct": 266.7,
-        "bh_cagr_pct": 29.0,
+        "bh_return_pct": 227.9,
+        "bh_cagr_pct": 26.2,
         "bh_max_dd_pct": -65.4,
-        "exposure_pct": 28.6,
+        "exposure_pct": 28.7,
         "skipped_gaps": 6,
         "by_side": {
           "LONG": {
@@ -2472,21 +3307,2221 @@
           "opposite signal": 0
         }
       }
+    },
+    "AMT": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 20,
+        "win_rate": 35.0,
+        "avg_r": -0.1,
+        "profit_factor": 0.85,
+        "avg_bars": 13.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -2.2,
+        "cagr_pct": -0.4,
+        "max_dd_pct": -5.7,
+        "bh_return_pct": -28.9,
+        "bh_cagr_pct": -6.5,
+        "bh_max_dd_pct": -46.1,
+        "exposure_pct": 21.7,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 20,
+            "win_rate": 35.0,
+            "avg_r": -0.1,
+            "profit_factor": 0.85,
+            "avg_bars": 13.9
+          }
+        },
+        "exits": {
+          "target": 4,
+          "stop": 12,
+          "time": 3,
+          "opposite signal": 1
+        }
+      },
+      "long_short": {
+        "trades": 53,
+        "win_rate": 37.7,
+        "avg_r": -0.06,
+        "profit_factor": 0.9,
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -3.6,
+        "cagr_pct": -0.7,
+        "max_dd_pct": -7.1,
+        "bh_return_pct": -28.9,
+        "bh_cagr_pct": -6.5,
+        "bh_max_dd_pct": -46.1,
+        "exposure_pct": 59.3,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 20,
+            "win_rate": 35.0,
+            "avg_r": -0.1,
+            "profit_factor": 0.85,
+            "avg_bars": 13.9
+          },
+          "SHORT": {
+            "trades": 33,
+            "win_rate": 39.4,
+            "avg_r": -0.04,
+            "profit_factor": 0.94,
+            "avg_bars": 14.6
+          }
+        },
+        "exits": {
+          "target": 12,
+          "stop": 29,
+          "time": 9,
+          "opposite signal": 3
+        }
+      },
+      "long_only": {
+        "trades": 20,
+        "win_rate": 35.0,
+        "avg_r": -0.1,
+        "profit_factor": 0.85,
+        "avg_bars": 13.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -2.2,
+        "cagr_pct": -0.4,
+        "max_dd_pct": -5.7,
+        "bh_return_pct": -28.9,
+        "bh_cagr_pct": -6.5,
+        "bh_max_dd_pct": -46.1,
+        "exposure_pct": 21.7,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 20,
+            "win_rate": 35.0,
+            "avg_r": -0.1,
+            "profit_factor": 0.85,
+            "avg_bars": 13.9
+          }
+        },
+        "exits": {
+          "target": 4,
+          "stop": 12,
+          "time": 3,
+          "opposite signal": 1
+        }
+      }
+    },
+    "AVGO": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 44,
+        "win_rate": 43.2,
+        "avg_r": 0.39,
+        "profit_factor": 1.69,
+        "avg_bars": 13.6,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 17.8,
+        "cagr_pct": 3.3,
+        "max_dd_pct": -9.8,
+        "bh_return_pct": 614.9,
+        "bh_cagr_pct": 47.1,
+        "bh_max_dd_pct": -41.5,
+        "exposure_pct": 46.7,
+        "skipped_gaps": 8,
+        "by_side": {
+          "LONG": {
+            "trades": 44,
+            "win_rate": 43.2,
+            "avg_r": 0.39,
+            "profit_factor": 1.69,
+            "avg_bars": 13.6
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 24,
+          "time": 6,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 54,
+        "win_rate": 40.7,
+        "avg_r": 0.21,
+        "profit_factor": 1.36,
+        "avg_bars": 14.1,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 11.3,
+        "cagr_pct": 2.1,
+        "max_dd_pct": -10.3,
+        "bh_return_pct": 614.9,
+        "bh_cagr_pct": 47.1,
+        "bh_max_dd_pct": -41.5,
+        "exposure_pct": 59.5,
+        "skipped_gaps": 9,
+        "by_side": {
+          "LONG": {
+            "trades": 44,
+            "win_rate": 43.2,
+            "avg_r": 0.39,
+            "profit_factor": 1.69,
+            "avg_bars": 13.6
+          },
+          "SHORT": {
+            "trades": 10,
+            "win_rate": 30.0,
+            "avg_r": -0.56,
+            "profit_factor": 0.24,
+            "avg_bars": 16.4
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 31,
+          "time": 9,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 44,
+        "win_rate": 43.2,
+        "avg_r": 0.39,
+        "profit_factor": 1.69,
+        "avg_bars": 13.6,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 17.8,
+        "cagr_pct": 3.3,
+        "max_dd_pct": -9.8,
+        "bh_return_pct": 614.9,
+        "bh_cagr_pct": 47.1,
+        "bh_max_dd_pct": -41.5,
+        "exposure_pct": 46.7,
+        "skipped_gaps": 8,
+        "by_side": {
+          "LONG": {
+            "trades": 44,
+            "win_rate": 43.2,
+            "avg_r": 0.39,
+            "profit_factor": 1.69,
+            "avg_bars": 13.6
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 24,
+          "time": 6,
+          "opposite signal": 0
+        }
+      }
+    },
+    "NFLX": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 29,
+        "win_rate": 41.4,
+        "avg_r": 0.06,
+        "profit_factor": 1.12,
+        "avg_bars": 18.0,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 1.6,
+        "cagr_pct": 0.3,
+        "max_dd_pct": -5.9,
+        "bh_return_pct": -3.5,
+        "bh_cagr_pct": -0.7,
+        "bh_max_dd_pct": -75.9,
+        "exposure_pct": 40.7,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 29,
+            "win_rate": 41.4,
+            "avg_r": 0.06,
+            "profit_factor": 1.12,
+            "avg_bars": 18.0
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 13,
+          "time": 9,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 45,
+        "win_rate": 48.9,
+        "avg_r": 0.38,
+        "profit_factor": 1.76,
+        "avg_bars": 18.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 18.2,
+        "cagr_pct": 3.3,
+        "max_dd_pct": -7.1,
+        "bh_return_pct": -3.5,
+        "bh_cagr_pct": -0.7,
+        "bh_max_dd_pct": -75.9,
+        "exposure_pct": 64.7,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 29,
+            "win_rate": 41.4,
+            "avg_r": 0.06,
+            "profit_factor": 1.12,
+            "avg_bars": 18.0
+          },
+          "SHORT": {
+            "trades": 16,
+            "win_rate": 62.5,
+            "avg_r": 0.96,
+            "profit_factor": 3.17,
+            "avg_bars": 19.2
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 18,
+          "time": 13,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 29,
+        "win_rate": 41.4,
+        "avg_r": 0.06,
+        "profit_factor": 1.12,
+        "avg_bars": 18.0,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 1.6,
+        "cagr_pct": 0.3,
+        "max_dd_pct": -5.9,
+        "bh_return_pct": -3.5,
+        "bh_cagr_pct": -0.7,
+        "bh_max_dd_pct": -75.9,
+        "exposure_pct": 40.7,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 29,
+            "win_rate": 41.4,
+            "avg_r": 0.06,
+            "profit_factor": 1.12,
+            "avg_bars": 18.0
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 13,
+          "time": 9,
+          "opposite signal": 0
+        }
+      }
+    },
+    "PLTR": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 33,
+        "win_rate": 54.5,
+        "avg_r": 0.41,
+        "profit_factor": 1.87,
+        "avg_bars": 13.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 15.6,
+        "cagr_pct": 2.9,
+        "max_dd_pct": -5.5,
+        "bh_return_pct": 699.4,
+        "bh_cagr_pct": 50.4,
+        "bh_max_dd_pct": -75.3,
+        "exposure_pct": 34.7,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 33,
+            "win_rate": 54.5,
+            "avg_r": 0.41,
+            "profit_factor": 1.87,
+            "avg_bars": 13.5
+          }
+        },
+        "exits": {
+          "target": 11,
+          "stop": 15,
+          "time": 7,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 51,
+        "win_rate": 51.0,
+        "avg_r": 0.25,
+        "profit_factor": 1.46,
+        "avg_bars": 14.1,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 14.8,
+        "cagr_pct": 2.7,
+        "max_dd_pct": -8.3,
+        "bh_return_pct": 699.4,
+        "bh_cagr_pct": 50.4,
+        "bh_max_dd_pct": -75.3,
+        "exposure_pct": 56.1,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 33,
+            "win_rate": 54.5,
+            "avg_r": 0.41,
+            "profit_factor": 1.87,
+            "avg_bars": 13.5
+          },
+          "SHORT": {
+            "trades": 18,
+            "win_rate": 44.4,
+            "avg_r": -0.03,
+            "profit_factor": 0.96,
+            "avg_bars": 15.3
+          }
+        },
+        "exits": {
+          "target": 15,
+          "stop": 25,
+          "time": 11,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 33,
+        "win_rate": 54.5,
+        "avg_r": 0.41,
+        "profit_factor": 1.87,
+        "avg_bars": 13.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 15.6,
+        "cagr_pct": 2.9,
+        "max_dd_pct": -5.5,
+        "bh_return_pct": 699.4,
+        "bh_cagr_pct": 50.4,
+        "bh_max_dd_pct": -75.3,
+        "exposure_pct": 34.7,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 33,
+            "win_rate": 54.5,
+            "avg_r": 0.41,
+            "profit_factor": 1.87,
+            "avg_bars": 13.5
+          }
+        },
+        "exits": {
+          "target": 11,
+          "stop": 15,
+          "time": 7,
+          "opposite signal": 0
+        }
+      }
+    },
+    "COIN": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 23,
+        "win_rate": 30.4,
+        "avg_r": 0.13,
+        "profit_factor": 1.19,
+        "avg_bars": 9.1,
+        "from": "2022-02-28",
+        "to": "2026-12-21",
+        "years": 4.8,
+        "return_pct": 2.7,
+        "cagr_pct": 0.6,
+        "max_dd_pct": -5.8,
+        "bh_return_pct": -43.9,
+        "bh_cagr_pct": -11.3,
+        "bh_max_dd_pct": -84.1,
+        "exposure_pct": 17.3,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 23,
+            "win_rate": 30.4,
+            "avg_r": 0.13,
+            "profit_factor": 1.19,
+            "avg_bars": 9.1
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 15,
+          "time": 1,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 45,
+        "win_rate": 35.6,
+        "avg_r": 0.06,
+        "profit_factor": 1.1,
+        "avg_bars": 11.8,
+        "from": "2022-02-28",
+        "to": "2026-12-21",
+        "years": 4.8,
+        "return_pct": 3.3,
+        "cagr_pct": 0.7,
+        "max_dd_pct": -8.2,
+        "bh_return_pct": -43.9,
+        "bh_cagr_pct": -11.3,
+        "bh_max_dd_pct": -84.1,
+        "exposure_pct": 43.8,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 23,
+            "win_rate": 30.4,
+            "avg_r": 0.13,
+            "profit_factor": 1.19,
+            "avg_bars": 9.1
+          },
+          "SHORT": {
+            "trades": 22,
+            "win_rate": 40.9,
+            "avg_r": -0.01,
+            "profit_factor": 0.98,
+            "avg_bars": 14.5
+          }
+        },
+        "exits": {
+          "target": 11,
+          "stop": 28,
+          "time": 6,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 23,
+        "win_rate": 30.4,
+        "avg_r": 0.13,
+        "profit_factor": 1.19,
+        "avg_bars": 9.1,
+        "from": "2022-02-28",
+        "to": "2026-12-21",
+        "years": 4.8,
+        "return_pct": 2.7,
+        "cagr_pct": 0.6,
+        "max_dd_pct": -5.8,
+        "bh_return_pct": -43.9,
+        "bh_cagr_pct": -11.3,
+        "bh_max_dd_pct": -84.1,
+        "exposure_pct": 17.3,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 23,
+            "win_rate": 30.4,
+            "avg_r": 0.13,
+            "profit_factor": 1.19,
+            "avg_bars": 9.1
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 15,
+          "time": 1,
+          "opposite signal": 0
+        }
+      }
+    },
+    "MSTR": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 25,
+        "win_rate": 40.0,
+        "avg_r": 0.23,
+        "profit_factor": 1.42,
+        "avg_bars": 14.2,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 5.7,
+        "cagr_pct": 1.1,
+        "max_dd_pct": -7.7,
+        "bh_return_pct": -34.4,
+        "bh_cagr_pct": -8.0,
+        "bh_max_dd_pct": -88.7,
+        "exposure_pct": 27.6,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 25,
+            "win_rate": 40.0,
+            "avg_r": 0.23,
+            "profit_factor": 1.42,
+            "avg_bars": 14.2
+          }
+        },
+        "exits": {
+          "target": 9,
+          "stop": 12,
+          "time": 4,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 48,
+        "win_rate": 52.1,
+        "avg_r": 0.49,
+        "profit_factor": 2.11,
+        "avg_bars": 15.0,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 27.4,
+        "cagr_pct": 4.9,
+        "max_dd_pct": -8.6,
+        "bh_return_pct": -34.4,
+        "bh_cagr_pct": -8.0,
+        "bh_max_dd_pct": -88.7,
+        "exposure_pct": 55.9,
+        "skipped_gaps": 9,
+        "by_side": {
+          "LONG": {
+            "trades": 25,
+            "win_rate": 40.0,
+            "avg_r": 0.23,
+            "profit_factor": 1.42,
+            "avg_bars": 14.2
+          },
+          "SHORT": {
+            "trades": 23,
+            "win_rate": 65.2,
+            "avg_r": 0.76,
+            "profit_factor": 3.44,
+            "avg_bars": 15.8
+          }
+        },
+        "exits": {
+          "target": 18,
+          "stop": 19,
+          "time": 11,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 25,
+        "win_rate": 40.0,
+        "avg_r": 0.23,
+        "profit_factor": 1.42,
+        "avg_bars": 14.2,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 5.7,
+        "cagr_pct": 1.1,
+        "max_dd_pct": -7.7,
+        "bh_return_pct": -34.4,
+        "bh_cagr_pct": -8.0,
+        "bh_max_dd_pct": -88.7,
+        "exposure_pct": 27.6,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 25,
+            "win_rate": 40.0,
+            "avg_r": 0.23,
+            "profit_factor": 1.42,
+            "avg_bars": 14.2
+          }
+        },
+        "exits": {
+          "target": 9,
+          "stop": 12,
+          "time": 4,
+          "opposite signal": 0
+        }
+      }
+    },
+    "ORCL": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 31,
+        "win_rate": 41.9,
+        "avg_r": 0.1,
+        "profit_factor": 1.15,
+        "avg_bars": 15.0,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 2.7,
+        "cagr_pct": 0.5,
+        "max_dd_pct": -9.3,
+        "bh_return_pct": 27.2,
+        "bh_cagr_pct": 4.8,
+        "bh_max_dd_pct": -71.1,
+        "exposure_pct": 36.2,
+        "skipped_gaps": 8,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 41.9,
+            "avg_r": 0.1,
+            "profit_factor": 1.15,
+            "avg_bars": 15.0
+          }
+        },
+        "exits": {
+          "target": 9,
+          "stop": 17,
+          "time": 5,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 52,
+        "win_rate": 46.2,
+        "avg_r": 0.13,
+        "profit_factor": 1.21,
+        "avg_bars": 14.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 6.2,
+        "cagr_pct": 1.2,
+        "max_dd_pct": -11.2,
+        "bh_return_pct": 27.2,
+        "bh_cagr_pct": 4.8,
+        "bh_max_dd_pct": -71.1,
+        "exposure_pct": 60.5,
+        "skipped_gaps": 10,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 41.9,
+            "avg_r": 0.1,
+            "profit_factor": 1.15,
+            "avg_bars": 15.0
+          },
+          "SHORT": {
+            "trades": 21,
+            "win_rate": 52.4,
+            "avg_r": 0.17,
+            "profit_factor": 1.33,
+            "avg_bars": 14.9
+          }
+        },
+        "exits": {
+          "target": 15,
+          "stop": 27,
+          "time": 10,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 31,
+        "win_rate": 41.9,
+        "avg_r": 0.1,
+        "profit_factor": 1.15,
+        "avg_bars": 15.0,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 2.7,
+        "cagr_pct": 0.5,
+        "max_dd_pct": -9.3,
+        "bh_return_pct": 27.2,
+        "bh_cagr_pct": 4.8,
+        "bh_max_dd_pct": -71.1,
+        "exposure_pct": 36.2,
+        "skipped_gaps": 8,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 41.9,
+            "avg_r": 0.1,
+            "profit_factor": 1.15,
+            "avg_bars": 15.0
+          }
+        },
+        "exits": {
+          "target": 9,
+          "stop": 17,
+          "time": 5,
+          "opposite signal": 0
+        }
+      }
+    },
+    "CRM": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 26,
+        "win_rate": 50.0,
+        "avg_r": 0.27,
+        "profit_factor": 1.51,
+        "avg_bars": 15.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 6.9,
+        "cagr_pct": 1.3,
+        "max_dd_pct": -6.4,
+        "bh_return_pct": -49.9,
+        "bh_cagr_pct": -12.7,
+        "bh_max_dd_pct": -59.2,
+        "exposure_pct": 31.2,
+        "skipped_gaps": 0,
+        "by_side": {
+          "LONG": {
+            "trades": 26,
+            "win_rate": 50.0,
+            "avg_r": 0.27,
+            "profit_factor": 1.51,
+            "avg_bars": 15.4
+          }
+        },
+        "exits": {
+          "target": 8,
+          "stop": 13,
+          "time": 5,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 49,
+        "win_rate": 44.9,
+        "avg_r": 0.13,
+        "profit_factor": 1.25,
+        "avg_bars": 16.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 6.1,
+        "cagr_pct": 1.2,
+        "max_dd_pct": -8.2,
+        "bh_return_pct": -49.9,
+        "bh_cagr_pct": -12.7,
+        "bh_max_dd_pct": -59.2,
+        "exposure_pct": 62.9,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 26,
+            "win_rate": 50.0,
+            "avg_r": 0.27,
+            "profit_factor": 1.51,
+            "avg_bars": 15.4
+          },
+          "SHORT": {
+            "trades": 23,
+            "win_rate": 39.1,
+            "avg_r": -0.03,
+            "profit_factor": 0.95,
+            "avg_bars": 17.7
+          }
+        },
+        "exits": {
+          "target": 13,
+          "stop": 23,
+          "time": 12,
+          "opposite signal": 1
+        }
+      },
+      "long_only": {
+        "trades": 26,
+        "win_rate": 50.0,
+        "avg_r": 0.27,
+        "profit_factor": 1.51,
+        "avg_bars": 15.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 6.9,
+        "cagr_pct": 1.3,
+        "max_dd_pct": -6.4,
+        "bh_return_pct": -49.9,
+        "bh_cagr_pct": -12.7,
+        "bh_max_dd_pct": -59.2,
+        "exposure_pct": 31.2,
+        "skipped_gaps": 0,
+        "by_side": {
+          "LONG": {
+            "trades": 26,
+            "win_rate": 50.0,
+            "avg_r": 0.27,
+            "profit_factor": 1.51,
+            "avg_bars": 15.4
+          }
+        },
+        "exits": {
+          "target": 8,
+          "stop": 13,
+          "time": 5,
+          "opposite signal": 0
+        }
+      }
+    },
+    "INTC": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 23,
+        "win_rate": 34.8,
+        "avg_r": 0.07,
+        "profit_factor": 1.11,
+        "avg_bars": 12.8,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 1.3,
+        "cagr_pct": 0.3,
+        "max_dd_pct": -5.1,
+        "bh_return_pct": 14.9,
+        "bh_cagr_pct": 2.8,
+        "bh_max_dd_pct": -67.6,
+        "exposure_pct": 23.0,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 23,
+            "win_rate": 34.8,
+            "avg_r": 0.07,
+            "profit_factor": 1.11,
+            "avg_bars": 12.8
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 14,
+          "time": 1,
+          "opposite signal": 1
+        }
+      },
+      "long_short": {
+        "trades": 45,
+        "win_rate": 37.8,
+        "avg_r": 0.14,
+        "profit_factor": 1.22,
+        "avg_bars": 15.2,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 4.8,
+        "cagr_pct": 0.9,
+        "max_dd_pct": -9.0,
+        "bh_return_pct": 14.9,
+        "bh_cagr_pct": 2.8,
+        "bh_max_dd_pct": -67.6,
+        "exposure_pct": 53.1,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 23,
+            "win_rate": 34.8,
+            "avg_r": 0.07,
+            "profit_factor": 1.11,
+            "avg_bars": 12.8
+          },
+          "SHORT": {
+            "trades": 22,
+            "win_rate": 40.9,
+            "avg_r": 0.22,
+            "profit_factor": 1.34,
+            "avg_bars": 17.6
+          }
+        },
+        "exits": {
+          "target": 12,
+          "stop": 25,
+          "time": 7,
+          "opposite signal": 1
+        }
+      },
+      "long_only": {
+        "trades": 23,
+        "win_rate": 34.8,
+        "avg_r": 0.07,
+        "profit_factor": 1.11,
+        "avg_bars": 12.8,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 1.3,
+        "cagr_pct": 0.3,
+        "max_dd_pct": -5.1,
+        "bh_return_pct": 14.9,
+        "bh_cagr_pct": 2.8,
+        "bh_max_dd_pct": -67.6,
+        "exposure_pct": 23.0,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 23,
+            "win_rate": 34.8,
+            "avg_r": 0.07,
+            "profit_factor": 1.11,
+            "avg_bars": 12.8
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 14,
+          "time": 1,
+          "opposite signal": 1
+        }
+      }
+    },
+    "MU": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 37,
+        "win_rate": 48.6,
+        "avg_r": 0.56,
+        "profit_factor": 2.09,
+        "avg_bars": 12.3,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 22.1,
+        "cagr_pct": 4.0,
+        "max_dd_pct": -8.1,
+        "bh_return_pct": 965.2,
+        "bh_cagr_pct": 59.1,
+        "bh_max_dd_pct": -57.8,
+        "exposure_pct": 35.5,
+        "skipped_gaps": 10,
+        "by_side": {
+          "LONG": {
+            "trades": 37,
+            "win_rate": 48.6,
+            "avg_r": 0.56,
+            "profit_factor": 2.09,
+            "avg_bars": 12.3
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 18,
+          "time": 4,
+          "opposite signal": 1
+        }
+      },
+      "long_short": {
+        "trades": 51,
+        "win_rate": 37.3,
+        "avg_r": 0.16,
+        "profit_factor": 1.25,
+        "avg_bars": 13.8,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 7.6,
+        "cagr_pct": 1.4,
+        "max_dd_pct": -12.8,
+        "bh_return_pct": 965.2,
+        "bh_cagr_pct": 59.1,
+        "bh_max_dd_pct": -57.8,
+        "exposure_pct": 54.8,
+        "skipped_gaps": 12,
+        "by_side": {
+          "LONG": {
+            "trades": 37,
+            "win_rate": 48.6,
+            "avg_r": 0.56,
+            "profit_factor": 2.09,
+            "avg_bars": 12.3
+          },
+          "SHORT": {
+            "trades": 14,
+            "win_rate": 7.1,
+            "avg_r": -0.9,
+            "profit_factor": 0.06,
+            "avg_bars": 17.6
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 28,
+          "time": 7,
+          "opposite signal": 2
+        }
+      },
+      "long_only": {
+        "trades": 37,
+        "win_rate": 48.6,
+        "avg_r": 0.56,
+        "profit_factor": 2.09,
+        "avg_bars": 12.3,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 22.1,
+        "cagr_pct": 4.0,
+        "max_dd_pct": -8.1,
+        "bh_return_pct": 965.2,
+        "bh_cagr_pct": 59.1,
+        "bh_max_dd_pct": -57.8,
+        "exposure_pct": 35.5,
+        "skipped_gaps": 10,
+        "by_side": {
+          "LONG": {
+            "trades": 37,
+            "win_rate": 48.6,
+            "avg_r": 0.56,
+            "profit_factor": 2.09,
+            "avg_bars": 12.3
+          }
+        },
+        "exits": {
+          "target": 14,
+          "stop": 18,
+          "time": 4,
+          "opposite signal": 1
+        }
+      }
+    },
+    "JPM": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 31,
+        "win_rate": 58.1,
+        "avg_r": 0.43,
+        "profit_factor": 2.12,
+        "avg_bars": 18.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 13.9,
+        "cagr_pct": 2.6,
+        "max_dd_pct": -3.1,
+        "bh_return_pct": 82.8,
+        "bh_cagr_pct": 12.6,
+        "bh_max_dd_pct": -39.5,
+        "exposure_pct": 44.5,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 58.1,
+            "avg_r": 0.43,
+            "profit_factor": 2.12,
+            "avg_bars": 18.5
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 10,
+          "time": 11,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 43,
+        "win_rate": 48.8,
+        "avg_r": 0.16,
+        "profit_factor": 1.35,
+        "avg_bars": 17.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 7.6,
+        "cagr_pct": 1.4,
+        "max_dd_pct": -5.9,
+        "bh_return_pct": 82.8,
+        "bh_cagr_pct": 12.6,
+        "bh_max_dd_pct": -39.5,
+        "exposure_pct": 58.5,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 58.1,
+            "avg_r": 0.43,
+            "profit_factor": 2.12,
+            "avg_bars": 18.5
+          },
+          "SHORT": {
+            "trades": 12,
+            "win_rate": 25.0,
+            "avg_r": -0.52,
+            "profit_factor": 0.27,
+            "avg_bars": 14.9
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 16,
+          "time": 15,
+          "opposite signal": 2
+        }
+      },
+      "long_only": {
+        "trades": 31,
+        "win_rate": 58.1,
+        "avg_r": 0.43,
+        "profit_factor": 2.12,
+        "avg_bars": 18.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 13.9,
+        "cagr_pct": 2.6,
+        "max_dd_pct": -3.1,
+        "bh_return_pct": 82.8,
+        "bh_cagr_pct": 12.6,
+        "bh_max_dd_pct": -39.5,
+        "exposure_pct": 44.5,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 58.1,
+            "avg_r": 0.43,
+            "profit_factor": 2.12,
+            "avg_bars": 18.5
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 10,
+          "time": 11,
+          "opposite signal": 0
+        }
+      }
+    },
+    "V": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 31,
+        "win_rate": 45.2,
+        "avg_r": 0.05,
+        "profit_factor": 1.09,
+        "avg_bars": 15.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 3.7,
+        "cagr_pct": 0.7,
+        "max_dd_pct": -4.9,
+        "bh_return_pct": 97.0,
+        "bh_cagr_pct": 14.2,
+        "bh_max_dd_pct": -24.5,
+        "exposure_pct": 37.4,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 45.2,
+            "avg_r": 0.05,
+            "profit_factor": 1.09,
+            "avg_bars": 15.5
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 16,
+          "time": 8,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 45,
+        "win_rate": 35.6,
+        "avg_r": -0.14,
+        "profit_factor": 0.78,
+        "avg_bars": 15.1,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -4.4,
+        "cagr_pct": -0.9,
+        "max_dd_pct": -8.9,
+        "bh_return_pct": 97.0,
+        "bh_cagr_pct": 14.2,
+        "bh_max_dd_pct": -24.5,
+        "exposure_pct": 52.8,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 45.2,
+            "avg_r": 0.05,
+            "profit_factor": 1.09,
+            "avg_bars": 15.5
+          },
+          "SHORT": {
+            "trades": 14,
+            "win_rate": 14.3,
+            "avg_r": -0.58,
+            "profit_factor": 0.3,
+            "avg_bars": 14.1
+          }
+        },
+        "exits": {
+          "target": 8,
+          "stop": 27,
+          "time": 10,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 31,
+        "win_rate": 45.2,
+        "avg_r": 0.05,
+        "profit_factor": 1.09,
+        "avg_bars": 15.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 3.7,
+        "cagr_pct": 0.7,
+        "max_dd_pct": -4.9,
+        "bh_return_pct": 97.0,
+        "bh_cagr_pct": 14.2,
+        "bh_max_dd_pct": -24.5,
+        "exposure_pct": 37.4,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 31,
+            "win_rate": 45.2,
+            "avg_r": 0.05,
+            "profit_factor": 1.09,
+            "avg_bars": 15.5
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 16,
+          "time": 8,
+          "opposite signal": 0
+        }
+      }
+    },
+    "LLY": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 44,
+        "win_rate": 52.3,
+        "avg_r": 0.53,
+        "profit_factor": 2.28,
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 25.7,
+        "cagr_pct": 4.6,
+        "max_dd_pct": -5.5,
+        "bh_return_pct": 404.5,
+        "bh_cagr_pct": 37.4,
+        "bh_max_dd_pct": -34.8,
+        "exposure_pct": 49.5,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 44,
+            "win_rate": 52.3,
+            "avg_r": 0.53,
+            "profit_factor": 2.28,
+            "avg_bars": 14.4
+          }
+        },
+        "exits": {
+          "target": 16,
+          "stop": 17,
+          "time": 11,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 55,
+        "win_rate": 43.6,
+        "avg_r": 0.28,
+        "profit_factor": 1.55,
+        "avg_bars": 13.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 16.1,
+        "cagr_pct": 3.0,
+        "max_dd_pct": -8.6,
+        "bh_return_pct": 404.5,
+        "bh_cagr_pct": 37.4,
+        "bh_max_dd_pct": -34.8,
+        "exposure_pct": 59.6,
+        "skipped_gaps": 6,
+        "by_side": {
+          "LONG": {
+            "trades": 44,
+            "win_rate": 52.3,
+            "avg_r": 0.53,
+            "profit_factor": 2.28,
+            "avg_bars": 14.4
+          },
+          "SHORT": {
+            "trades": 11,
+            "win_rate": 9.1,
+            "avg_r": -0.72,
+            "profit_factor": 0.21,
+            "avg_bars": 11.8
+          }
+        },
+        "exits": {
+          "target": 17,
+          "stop": 25,
+          "time": 11,
+          "opposite signal": 2
+        }
+      },
+      "long_only": {
+        "trades": 44,
+        "win_rate": 52.3,
+        "avg_r": 0.53,
+        "profit_factor": 2.28,
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 25.7,
+        "cagr_pct": 4.6,
+        "max_dd_pct": -5.5,
+        "bh_return_pct": 404.5,
+        "bh_cagr_pct": 37.4,
+        "bh_max_dd_pct": -34.8,
+        "exposure_pct": 49.5,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 44,
+            "win_rate": 52.3,
+            "avg_r": 0.53,
+            "profit_factor": 2.28,
+            "avg_bars": 14.4
+          }
+        },
+        "exits": {
+          "target": 16,
+          "stop": 17,
+          "time": 11,
+          "opposite signal": 0
+        }
+      }
+    },
+    "UNH": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 33,
+        "win_rate": 24.2,
+        "avg_r": -0.35,
+        "profit_factor": 0.58,
+        "avg_bars": 13.2,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -11.1,
+        "cagr_pct": -2.3,
+        "max_dd_pct": -16.0,
+        "bh_return_pct": -24.6,
+        "bh_cagr_pct": -5.4,
+        "bh_max_dd_pct": -62.0,
+        "exposure_pct": 33.8,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 33,
+            "win_rate": 24.2,
+            "avg_r": -0.35,
+            "profit_factor": 0.58,
+            "avg_bars": 13.2
+          }
+        },
+        "exits": {
+          "target": 5,
+          "stop": 21,
+          "time": 6,
+          "opposite signal": 1
+        }
+      },
+      "long_short": {
+        "trades": 53,
+        "win_rate": 28.3,
+        "avg_r": -0.25,
+        "profit_factor": 0.68,
+        "avg_bars": 14.3,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -13.1,
+        "cagr_pct": -2.7,
+        "max_dd_pct": -19.0,
+        "bh_return_pct": -24.6,
+        "bh_cagr_pct": -5.4,
+        "bh_max_dd_pct": -62.0,
+        "exposure_pct": 59.1,
+        "skipped_gaps": 6,
+        "by_side": {
+          "LONG": {
+            "trades": 33,
+            "win_rate": 24.2,
+            "avg_r": -0.35,
+            "profit_factor": 0.58,
+            "avg_bars": 13.2
+          },
+          "SHORT": {
+            "trades": 20,
+            "win_rate": 35.0,
+            "avg_r": -0.09,
+            "profit_factor": 0.87,
+            "avg_bars": 16.2
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 32,
+          "time": 9,
+          "opposite signal": 2
+        }
+      },
+      "long_only": {
+        "trades": 33,
+        "win_rate": 24.2,
+        "avg_r": -0.35,
+        "profit_factor": 0.58,
+        "avg_bars": 13.2,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -11.1,
+        "cagr_pct": -2.3,
+        "max_dd_pct": -16.0,
+        "bh_return_pct": -24.6,
+        "bh_cagr_pct": -5.4,
+        "bh_max_dd_pct": -62.0,
+        "exposure_pct": 33.8,
+        "skipped_gaps": 4,
+        "by_side": {
+          "LONG": {
+            "trades": 33,
+            "win_rate": 24.2,
+            "avg_r": -0.35,
+            "profit_factor": 0.58,
+            "avg_bars": 13.2
+          }
+        },
+        "exits": {
+          "target": 5,
+          "stop": 21,
+          "time": 6,
+          "opposite signal": 1
+        }
+      }
+    },
+    "XOM": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 41,
+        "win_rate": 36.6,
+        "avg_r": -0.02,
+        "profit_factor": 0.97,
+        "avg_bars": 10.7,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -1.4,
+        "cagr_pct": -0.3,
+        "max_dd_pct": -10.7,
+        "bh_return_pct": 137.0,
+        "bh_cagr_pct": 18.5,
+        "bh_max_dd_pct": -21.7,
+        "exposure_pct": 34.3,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 41,
+            "win_rate": 36.6,
+            "avg_r": -0.02,
+            "profit_factor": 0.97,
+            "avg_bars": 10.7
+          }
+        },
+        "exits": {
+          "target": 12,
+          "stop": 25,
+          "time": 3,
+          "opposite signal": 1
+        }
+      },
+      "long_short": {
+        "trades": 54,
+        "win_rate": 35.2,
+        "avg_r": -0.11,
+        "profit_factor": 0.83,
+        "avg_bars": 11.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -6.3,
+        "cagr_pct": -1.3,
+        "max_dd_pct": -14.3,
+        "bh_return_pct": 137.0,
+        "bh_cagr_pct": 18.5,
+        "bh_max_dd_pct": -21.7,
+        "exposure_pct": 50.0,
+        "skipped_gaps": 9,
+        "by_side": {
+          "LONG": {
+            "trades": 41,
+            "win_rate": 36.6,
+            "avg_r": -0.02,
+            "profit_factor": 0.97,
+            "avg_bars": 10.7
+          },
+          "SHORT": {
+            "trades": 13,
+            "win_rate": 30.8,
+            "avg_r": -0.39,
+            "profit_factor": 0.36,
+            "avg_bars": 15.5
+          }
+        },
+        "exits": {
+          "target": 13,
+          "stop": 32,
+          "time": 8,
+          "opposite signal": 1
+        }
+      },
+      "long_only": {
+        "trades": 41,
+        "win_rate": 36.6,
+        "avg_r": -0.02,
+        "profit_factor": 0.97,
+        "avg_bars": 10.7,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -1.4,
+        "cagr_pct": -0.3,
+        "max_dd_pct": -10.7,
+        "bh_return_pct": 137.0,
+        "bh_cagr_pct": 18.5,
+        "bh_max_dd_pct": -21.7,
+        "exposure_pct": 34.3,
+        "skipped_gaps": 5,
+        "by_side": {
+          "LONG": {
+            "trades": 41,
+            "win_rate": 36.6,
+            "avg_r": -0.02,
+            "profit_factor": 0.97,
+            "avg_bars": 10.7
+          }
+        },
+        "exits": {
+          "target": 12,
+          "stop": 25,
+          "time": 3,
+          "opposite signal": 1
+        }
+      }
+    },
+    "COST": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 36,
+        "win_rate": 47.2,
+        "avg_r": 0.25,
+        "profit_factor": 1.48,
+        "avg_bars": 15.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 9.0,
+        "cagr_pct": 1.7,
+        "max_dd_pct": -4.9,
+        "bh_return_pct": 104.0,
+        "bh_cagr_pct": 15.0,
+        "bh_max_dd_pct": -31.5,
+        "exposure_pct": 44.6,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 36,
+            "win_rate": 47.2,
+            "avg_r": 0.25,
+            "profit_factor": 1.48,
+            "avg_bars": 15.9
+          }
+        },
+        "exits": {
+          "target": 13,
+          "stop": 17,
+          "time": 6,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 45,
+        "win_rate": 42.2,
+        "avg_r": 0.14,
+        "profit_factor": 1.26,
+        "avg_bars": 15.2,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 6.2,
+        "cagr_pct": 1.2,
+        "max_dd_pct": -8.7,
+        "bh_return_pct": 104.0,
+        "bh_cagr_pct": 15.0,
+        "bh_max_dd_pct": -31.5,
+        "exposure_pct": 53.1,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 36,
+            "win_rate": 47.2,
+            "avg_r": 0.25,
+            "profit_factor": 1.48,
+            "avg_bars": 15.9
+          },
+          "SHORT": {
+            "trades": 9,
+            "win_rate": 22.2,
+            "avg_r": -0.27,
+            "profit_factor": 0.6,
+            "avg_bars": 12.1
+          }
+        },
+        "exits": {
+          "target": 15,
+          "stop": 23,
+          "time": 7,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 36,
+        "win_rate": 47.2,
+        "avg_r": 0.25,
+        "profit_factor": 1.48,
+        "avg_bars": 15.9,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 9.0,
+        "cagr_pct": 1.7,
+        "max_dd_pct": -4.9,
+        "bh_return_pct": 104.0,
+        "bh_cagr_pct": 15.0,
+        "bh_max_dd_pct": -31.5,
+        "exposure_pct": 44.6,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 36,
+            "win_rate": 47.2,
+            "avg_r": 0.25,
+            "profit_factor": 1.48,
+            "avg_bars": 15.9
+          }
+        },
+        "exits": {
+          "target": 13,
+          "stop": 17,
+          "time": 6,
+          "opposite signal": 0
+        }
+      }
+    },
+    "WMT": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 42,
+        "win_rate": 52.4,
+        "avg_r": 0.37,
+        "profit_factor": 1.78,
+        "avg_bars": 15.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 16.4,
+        "cagr_pct": 3.0,
+        "max_dd_pct": -5.6,
+        "bh_return_pct": 144.1,
+        "bh_cagr_pct": 19.1,
+        "bh_max_dd_pct": -26.0,
+        "exposure_pct": 50.7,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 42,
+            "win_rate": 52.4,
+            "avg_r": 0.37,
+            "profit_factor": 1.78,
+            "avg_bars": 15.5
+          }
+        },
+        "exits": {
+          "target": 15,
+          "stop": 19,
+          "time": 8,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 53,
+        "win_rate": 43.4,
+        "avg_r": 0.13,
+        "profit_factor": 1.24,
+        "avg_bars": 15.0,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 6.6,
+        "cagr_pct": 1.3,
+        "max_dd_pct": -11.8,
+        "bh_return_pct": 144.1,
+        "bh_cagr_pct": 19.1,
+        "bh_max_dd_pct": -26.0,
+        "exposure_pct": 62.1,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 42,
+            "win_rate": 52.4,
+            "avg_r": 0.37,
+            "profit_factor": 1.78,
+            "avg_bars": 15.5
+          },
+          "SHORT": {
+            "trades": 11,
+            "win_rate": 9.1,
+            "avg_r": -0.79,
+            "profit_factor": 0.01,
+            "avg_bars": 13.3
+          }
+        },
+        "exits": {
+          "target": 15,
+          "stop": 27,
+          "time": 10,
+          "opposite signal": 1
+        }
+      },
+      "long_only": {
+        "trades": 42,
+        "win_rate": 52.4,
+        "avg_r": 0.37,
+        "profit_factor": 1.78,
+        "avg_bars": 15.5,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 16.4,
+        "cagr_pct": 3.0,
+        "max_dd_pct": -5.6,
+        "bh_return_pct": 144.1,
+        "bh_cagr_pct": 19.1,
+        "bh_max_dd_pct": -26.0,
+        "exposure_pct": 50.7,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 42,
+            "win_rate": 52.4,
+            "avg_r": 0.37,
+            "profit_factor": 1.78,
+            "avg_bars": 15.5
+          }
+        },
+        "exits": {
+          "target": 15,
+          "stop": 19,
+          "time": 8,
+          "opposite signal": 0
+        }
+      }
+    },
+    "BA": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 21,
+        "win_rate": 38.1,
+        "avg_r": -0.08,
+        "profit_factor": 0.88,
+        "avg_bars": 15.7,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -1.7,
+        "cagr_pct": -0.3,
+        "max_dd_pct": -8.7,
+        "bh_return_pct": -27.6,
+        "bh_cagr_pct": -6.1,
+        "bh_max_dd_pct": -50.3,
+        "exposure_pct": 25.7,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 21,
+            "win_rate": 38.1,
+            "avg_r": -0.08,
+            "profit_factor": 0.88,
+            "avg_bars": 15.7
+          }
+        },
+        "exits": {
+          "target": 4,
+          "stop": 13,
+          "time": 4,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 49,
+        "win_rate": 36.7,
+        "avg_r": 0.21,
+        "profit_factor": 1.35,
+        "avg_bars": 15.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 9.6,
+        "cagr_pct": 1.8,
+        "max_dd_pct": -7.9,
+        "bh_return_pct": -27.6,
+        "bh_cagr_pct": -6.1,
+        "bh_max_dd_pct": -50.3,
+        "exposure_pct": 58.9,
+        "skipped_gaps": 10,
+        "by_side": {
+          "LONG": {
+            "trades": 21,
+            "win_rate": 38.1,
+            "avg_r": -0.08,
+            "profit_factor": 0.88,
+            "avg_bars": 15.7
+          },
+          "SHORT": {
+            "trades": 28,
+            "win_rate": 35.7,
+            "avg_r": 0.43,
+            "profit_factor": 1.75,
+            "avg_bars": 15.2
+          }
+        },
+        "exits": {
+          "target": 12,
+          "stop": 27,
+          "time": 9,
+          "opposite signal": 1
+        }
+      },
+      "long_only": {
+        "trades": 21,
+        "win_rate": 38.1,
+        "avg_r": -0.08,
+        "profit_factor": 0.88,
+        "avg_bars": 15.7,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -1.7,
+        "cagr_pct": -0.3,
+        "max_dd_pct": -8.7,
+        "bh_return_pct": -27.6,
+        "bh_cagr_pct": -6.1,
+        "bh_max_dd_pct": -50.3,
+        "exposure_pct": 25.7,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 21,
+            "win_rate": 38.1,
+            "avg_r": -0.08,
+            "profit_factor": 0.88,
+            "avg_bars": 15.7
+          }
+        },
+        "exits": {
+          "target": 4,
+          "stop": 13,
+          "time": 4,
+          "opposite signal": 0
+        }
+      }
+    },
+    "DIS": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 17,
+        "win_rate": 47.1,
+        "avg_r": 0.46,
+        "profit_factor": 1.93,
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 8.5,
+        "cagr_pct": 1.6,
+        "max_dd_pct": -4.3,
+        "bh_return_pct": -26.1,
+        "bh_cagr_pct": -5.8,
+        "bh_max_dd_pct": -54.7,
+        "exposure_pct": 19.1,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 17,
+            "win_rate": 47.1,
+            "avg_r": 0.46,
+            "profit_factor": 1.93,
+            "avg_bars": 14.4
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 7,
+          "time": 2,
+          "opposite signal": 1
+        }
+      },
+      "long_short": {
+        "trades": 50,
+        "win_rate": 42.0,
+        "avg_r": 0.2,
+        "profit_factor": 1.33,
+        "avg_bars": 13.6,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 10.2,
+        "cagr_pct": 1.9,
+        "max_dd_pct": -7.5,
+        "bh_return_pct": -26.1,
+        "bh_cagr_pct": -5.8,
+        "bh_max_dd_pct": -54.7,
+        "exposure_pct": 52.9,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 17,
+            "win_rate": 47.1,
+            "avg_r": 0.46,
+            "profit_factor": 1.93,
+            "avg_bars": 14.4
+          },
+          "SHORT": {
+            "trades": 33,
+            "win_rate": 39.4,
+            "avg_r": 0.06,
+            "profit_factor": 1.09,
+            "avg_bars": 13.2
+          }
+        },
+        "exits": {
+          "target": 16,
+          "stop": 27,
+          "time": 6,
+          "opposite signal": 1
+        }
+      },
+      "long_only": {
+        "trades": 17,
+        "win_rate": 47.1,
+        "avg_r": 0.46,
+        "profit_factor": 1.93,
+        "avg_bars": 14.4,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": 8.5,
+        "cagr_pct": 1.6,
+        "max_dd_pct": -4.3,
+        "bh_return_pct": -26.1,
+        "bh_cagr_pct": -5.8,
+        "bh_max_dd_pct": -54.7,
+        "exposure_pct": 19.1,
+        "skipped_gaps": 1,
+        "by_side": {
+          "LONG": {
+            "trades": 17,
+            "win_rate": 47.1,
+            "avg_r": 0.46,
+            "profit_factor": 1.93,
+            "avg_bars": 14.4
+          }
+        },
+        "exits": {
+          "target": 7,
+          "stop": 7,
+          "time": 2,
+          "opposite signal": 1
+        }
+      }
+    },
+    "KO": {
+      "kind": "stock",
+      "shorts": false,
+      "active": {
+        "trades": 37,
+        "win_rate": 37.8,
+        "avg_r": -0.02,
+        "profit_factor": 0.97,
+        "avg_bars": 15.6,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -1.0,
+        "cagr_pct": -0.2,
+        "max_dd_pct": -7.8,
+        "bh_return_pct": 64.5,
+        "bh_cagr_pct": 10.3,
+        "bh_max_dd_pct": -20.9,
+        "exposure_pct": 44.9,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 37,
+            "win_rate": 37.8,
+            "avg_r": -0.02,
+            "profit_factor": 0.97,
+            "avg_bars": 15.6
+          }
+        },
+        "exits": {
+          "target": 8,
+          "stop": 21,
+          "time": 8,
+          "opposite signal": 0
+        }
+      },
+      "long_short": {
+        "trades": 52,
+        "win_rate": 30.8,
+        "avg_r": -0.21,
+        "profit_factor": 0.7,
+        "avg_bars": 13.6,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -10.7,
+        "cagr_pct": -2.2,
+        "max_dd_pct": -14.9,
+        "bh_return_pct": 64.5,
+        "bh_cagr_pct": 10.3,
+        "bh_max_dd_pct": -20.9,
+        "exposure_pct": 54.9,
+        "skipped_gaps": 3,
+        "by_side": {
+          "LONG": {
+            "trades": 37,
+            "win_rate": 37.8,
+            "avg_r": -0.02,
+            "profit_factor": 0.97,
+            "avg_bars": 15.6
+          },
+          "SHORT": {
+            "trades": 15,
+            "win_rate": 13.3,
+            "avg_r": -0.69,
+            "profit_factor": 0.28,
+            "avg_bars": 8.5
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 34,
+          "time": 8,
+          "opposite signal": 0
+        }
+      },
+      "long_only": {
+        "trades": 37,
+        "win_rate": 37.8,
+        "avg_r": -0.02,
+        "profit_factor": 0.97,
+        "avg_bars": 15.6,
+        "from": "2021-11-09",
+        "to": "2026-12-21",
+        "years": 5.1,
+        "return_pct": -1.0,
+        "cagr_pct": -0.2,
+        "max_dd_pct": -7.8,
+        "bh_return_pct": 64.5,
+        "bh_cagr_pct": 10.3,
+        "bh_max_dd_pct": -20.9,
+        "exposure_pct": 44.9,
+        "skipped_gaps": 2,
+        "by_side": {
+          "LONG": {
+            "trades": 37,
+            "win_rate": 37.8,
+            "avg_r": -0.02,
+            "profit_factor": 0.97,
+            "avg_bars": 15.6
+          }
+        },
+        "exits": {
+          "target": 8,
+          "stop": 21,
+          "time": 8,
+          "opposite signal": 0
+        }
+      }
     }
   },
   "pooled": {
-    "trades": 830,
-    "win_rate": 42.0,
-    "avg_r": 0.14,
-    "profit_factor": 1.25,
+    "trades": 1453,
+    "win_rate": 42.8,
+    "avg_r": 0.17,
+    "profit_factor": 1.31,
     "avg_bars": 14.5,
     "by_side": {
       "LONG": {
-        "trades": 593,
-        "win_rate": 40.3,
-        "avg_r": 0.13,
-        "profit_factor": 1.22,
-        "avg_bars": 13.7
+        "trades": 1216,
+        "win_rate": 42.1,
+        "avg_r": 0.18,
+        "profit_factor": 1.3,
+        "avg_bars": 14.0
       },
       "SHORT": {
         "trades": 237,
