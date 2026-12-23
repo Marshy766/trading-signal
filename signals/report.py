@@ -116,7 +116,8 @@ def markdown(run_date: str, calls: list, summaries: dict, pooled: dict, errors: 
     for sym, s in summaries.items():
         both = s["active"]
         if not both.get("trades"):
-            lines.append(f"| {sym} | {both.get('from', '-')}→{both.get('to', '-')} | 0 | - | - | - | - | - | - | - | - |")
+            period = f"{both['from'][:7]}→{both['to'][:7]}" if both.get("from") else "too new"
+            lines.append(f"| {sym} | {period} | 0 | - | - | - | - | - | - | - | - |")
             continue
         lines.append(
             f"| {sym} | {both['from'][:7]}→{both['to'][:7]} | {both['trades']} | {_pct(both['win_rate'])} | "

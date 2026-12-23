@@ -198,6 +198,7 @@ def test_new_listing_is_too_new_not_a_data_error(tmp_path, monkeypatch):
 
     md = (tmp_path / "r" / "latest.md").read_text()
     assert "| NEWCO |" in md and "not enough history yet: 22 of 221 trading days" in md
+    assert "| NEWCO | too new | 0 |" in md
 
     text = report.short_text(data["date"], [Call(**c) for c in data["calls"]], data["errors"])
     assert "⏳ Too new to score (needs 221 trading days): NEWCO 22 days" in text
