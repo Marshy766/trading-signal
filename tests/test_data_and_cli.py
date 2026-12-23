@@ -134,3 +134,44 @@ def test_yahoo_falls_back_to_stdlib_without_curl_cffi(monkeypatch):
     monkeypatch.setattr(data, "_browser_http", None)
     monkeypatch.setattr(data, "_get_json", lambda url, retries, timeout: {"via": "urllib"})
     assert data._get_json_browser("https://example/x") == {"via": "urllib"}
+
+
+def _call(action, score):
+    from signals.strategy import Call
+
+    return Call(
+        symbol="CRM",
+        kind="stock",
+        date="2026-12-22",
+        action=action,
+        close=100.0,
+        score=score,
+        components=None,
+        rsi=23.0,
+        adx=30.0,
+        atr_pct=2.0,
+        entry=100.0,
+        stop=105.0,
+        target1=90.0,
+        reasons=["bearish but RSI 23 is oversold"],
+    )
+
+
+def test_bearish_wait_and_short_become_no_trade_when_shorts_off():
+    from signals.__main__ import apply_short_policy
+
+    for action in ("SHORT", "WAIT"):
+        c = _call(action, -93.0)
+        apply_short_policy(c, allow_short=False)
+        assert c.action == "NO TRADE" and c.entry is None and c.stop is None and c.target1 is None
+        assert c.reasons[0].startswith("bearish setup (score -93); shorts are off for stocks")
+
+
+def test_short_policy_leaves_other_calls_alone():
+    from signals.__main__ import apply_short_policy
+
+    cases = [("WAIT", 80.0, False), ("LONG", 70.0, False), ("SHORT", -70.0, True), ("WAIT", -93.0, True)]
+    for action, score, allow in cases:
+        c = _call(action, score)
+        apply_short_policy(c, allow_short=allow)
+        assert c.action == action
