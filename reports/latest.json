@@ -868,12 +868,12 @@
       "adx": 42.7,
       "atr_pct": 7.5,
       "entry": null,
-      "entry_max": 93.18326786178504,
-      "stop": 113.17869480841098,
-      "stop_note": "above swing high 111.72",
-      "target1": 64.1326158763421,
-      "target2": 47.78392289898581,
-      "risk_pct": 16.88,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
       "support": [
         94.87999725341797,
         90.31999969482422
@@ -909,12 +909,12 @@
       "adx": 48.0,
       "atr_pct": 10.8,
       "entry": null,
-      "entry_max": 54.85632974327431,
-      "stop": 72.3494663937059,
-      "stop_note": "above swing high 71.10",
-      "target1": 29.241065839297192,
-      "target2": 14.871598987827625,
-      "risk_pct": 24.78,
+      "entry_max": null,
+      "stop": null,
+      "stop_note": "",
+      "target1": null,
+      "target2": null,
+      "risk_pct": null,
       "support": [
         51.650001525878906
       ],
@@ -976,7 +976,7 @@
       "symbol": "CRM",
       "kind": "stock",
       "date": "2026-12-21",
-      "action": "WAIT",
+      "action": "NO TRADE",
       "close": 155.35000610351562,
       "score": -93.4,
       "components": {
@@ -1004,6 +1004,7 @@
         163.52000427246094
       ],
       "reasons": [
+        "bearish setup (score -93); shorts are off for stocks, so avoid buying",
         "bearish but RSI 23 is oversold; wait for a bounce",
         "price below the 200-day SMA (196.40)",
         "50-day EMA below 200-day SMA (death-cross regime)",

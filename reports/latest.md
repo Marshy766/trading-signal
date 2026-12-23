@@ -16,10 +16,6 @@ Signals from daily-candle technical analysis. They are probabilities, not certai
 | **BTC** | 🔴 SHORT | -59 | 48,034 | 46,538 | 51,699 | 40,704 | 37,039 | 7.6% | 41% win, +0.08R avg, 39 trades |
 | **SOL** | 🔴 SHORT | -57 | 60.41 | 58.35 | 68.65 | 43.92 | 35.68 | 13.7% | 46% win, +0.17R avg, 35 trades |
 
-## Watch list (setup is there, but price is stretched)
-
-- **CRM** (score -93): bearish but RSI 23 is oversold; wait for a bounce
-
 ## Why
 
 **BTC** closed at 48,034 on 2026-12-22. RSI 43, ADX 42, daily range (ATR) 6.2%.
@@ -109,14 +105,6 @@ Signals from daily-candle technical analysis. They are probabilities, not certai
 - stop placed below swing low 123.59
 - support: 123.59, 123.37; resistance: 133.89, 134.39
 
-**CRM** closed at 155.35 on 2026-12-21. RSI 23, ADX 42, daily range (ATR) 4.8%.
-- bearish but RSI 23 is oversold; wait for a bounce
-- price below the 200-day SMA (196.40)
-- 50-day EMA below 200-day SMA (death-cross regime)
-- MACD histogram negative and rising
-- OBV below its 20-day average (volume favours sellers)
-- support: 155.15, 153.53; resistance: 156.48, 163.52
-
 ## No trade
 
 | Asset | Close | Score | RSI | ADX | Reason |
@@ -137,6 +125,7 @@ Signals from daily-candle technical analysis. They are probabilities, not certai
 | COIN | 96.83 | -58 | 41 | 43 | bearish setup (score -58); shorts are off for stocks, so avoid buying |
 | MSTR | 57.98 | -73 | 31 | 48 | bearish setup (score -73); shorts are off for stocks, so avoid buying |
 | ORCL | 120.98 | +14 | 60 | 20 | score +14 is inside the ±50 no-trade zone |
+| CRM | 155.35 | -93 | 23 | 42 | bearish setup (score -93); shorts are off for stocks, so avoid buying |
 | INTC | 59.20 | +17 | 49 | 26 | score +17 is inside the ±50 no-trade zone |
 | MU | 800.00 | -2 | 54 | 20 | score -2 is inside the ±50 no-trade zone |
 | JPM | 305.93 | -32 | 43 | 32 | score -32 is inside the ±50 no-trade zone |
