@@ -119,3 +119,30 @@ def test_long_message_is_sent_in_parts(sent, monkeypatch):
     assert ok and status == ["telegram: sent (200) x3 parts"]
     texts = [urllib.parse.parse_qs(r.data.decode())["text"][0] for r in sent]
     assert "\n".join(texts) == text
+
+
+def test_short_text_lists_no_trade_assets():
+    def idle(sym, score):
+        return Call(
+            symbol=sym,
+            kind="stock",
+            date="2026-12-22",
+            action="NO TRADE",
+            close=1.0,
+            score=score,
+            components=None,
+            rsi=50.0,
+            adx=20.0,
+            atr_pct=1.0,
+        )
+
+    from signals.__main__ import apply_short_policy
+
+    crm = idle("CRM", -93.0)
+    crm.action, crm.reasons = "WAIT", ["bearish but RSI 23 is oversold"]
+    apply_short_policy(crm, allow_short=False)
+    text = report.short_text("2026-12-23", [idle("AAPL", 15.0), crm, idle("NVDA", -14.4), idle("NEW", None)])
+    assert "No trades today." in text
+    assert "⛔ Avoid buying (bearish, stock shorts are off): CRM -93" in text
+    assert "⚪ No trade today (needs score ±50 and a clear trend): AAPL +15, NVDA -14, NEW" in text
+    assert "Watching" not in text
