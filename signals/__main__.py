@@ -27,7 +27,7 @@ def apply_short_policy(call, allow_short: bool) -> None:
     """With shorts off, every bearish call (SHORT, or WAIT for a bounce to short) becomes "avoid buying"."""
     if allow_short or call.action not in (SHORT, WAIT) or call.score is None or call.score >= 0:
         return
-    call.reasons.insert(0, f"bearish setup (score {call.score:+.0f}); shorts are off for {call.kind}s, so avoid buying")
+    call.reasons.insert(0, f"{report.AVOID_BUYING} (score {call.score:+.0f}); shorts are off for {call.kind}s, so avoid buying")
     call.action = NONE
     call.entry = call.entry_max = call.stop = call.target1 = call.target2 = call.risk_pct = None
     call.stop_note = ""

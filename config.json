@@ -3,7 +3,8 @@
   "stocks": [
     "SPY", "QQQ", "AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD",
     "AMT", "AVGO", "NFLX", "PLTR", "COIN", "MSTR", "ORCL", "CRM", "INTC", "MU",
-    "JPM", "V", "LLY", "UNH", "XOM", "COST", "WMT", "BA", "DIS", "KO"
+    "JPM", "V", "LLY", "UNH", "XOM", "COST", "WMT", "BA", "DIS", "KO",
+    "ANT"
   ],
   "history_years": 6,
   "fee_pct_crypto": 0.10,

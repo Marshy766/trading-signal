@@ -20,6 +20,7 @@ from .data import Bars
 
 LONG, SHORT, WAIT, NONE = "LONG", "SHORT", "WAIT", "NO TRADE"
 WARMUP = 220  # bars needed before the 200-day SMA slope and ADX are reliable
+MIN_HISTORY = WARMUP + 1  # trading days of history an asset needs before it can get a call
 
 
 @dataclass(frozen=True)
@@ -158,7 +159,9 @@ def raw_signal(a: Analysis, t: int, p: Params) -> tuple[str, Score | None, list[
     """Return (action, score, reasons) for bar t."""
     s = score_at(a, t)
     if s is None:
-        return NONE, None, ["not enough history"]
+        if t < WARMUP:
+            return NONE, None, [f"not enough history yet: {t + 1} of {MIN_HISTORY} trading days"]
+        return NONE, None, ["indicator data missing"]
     adx, rsi = a.adx14[t], a.rsi14[t]
     reasons: list[str] = []
     if abs(s.total) < p.min_score:
@@ -223,6 +226,7 @@ class Call:
     resistance: list | None = None
     reasons: list | None = None
     track_record: dict | None = None  # filled in from the backtest
+    history_days: int | None = None  # trading days of data up to this call
 
 
 def make_call(a: Analysis, kind: str, p: Params, t: int | None = None) -> Call:
@@ -234,6 +238,7 @@ def make_call(a: Analysis, kind: str, p: Params, t: int | None = None) -> Call:
         symbol=a.bars.symbol,
         kind=kind,
         date=a.bars.dates[t],
+        history_days=t + 1,
         action=action,
         close=close,
         score=s.total if s else None,
