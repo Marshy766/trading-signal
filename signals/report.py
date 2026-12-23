@@ -167,6 +167,13 @@ def report_url() -> str:
     return "reports/latest.md"
 
 
+AVOID_BUYING = "bearish setup"  # first reason of calls turned into "avoid buying" because shorts are off
+
+
+def _scored(c: Call) -> str:
+    return f"{c.symbol} {c.score:+.0f}" if c.score is not None else c.symbol
+
+
 def short_text(run_date: str, calls: list, errors: dict | None = None) -> str:
     """Compact message for Telegram / Discord."""
     lines = [f"Daily signals {run_date}"]
@@ -181,6 +188,13 @@ def short_text(run_date: str, calls: list, errors: dict | None = None) -> str:
     waiting = [c.symbol for c in calls if c.action == WAIT]
     if waiting:
         lines.append("🟡 Watching: " + ", ".join(waiting))
+    idle = [c for c in calls if c.action not in (LONG, SHORT, WAIT)]
+    avoid = [c for c in idle if c.reasons and c.reasons[0].startswith(AVOID_BUYING)]
+    if avoid:
+        lines.append("⛔ Avoid buying (bearish, stock shorts are off): " + ", ".join(_scored(c) for c in avoid))
+    rest = [c for c in idle if c not in avoid]
+    if rest:
+        lines.append("⚪ No trade today (needs score ±50 and a clear trend): " + ", ".join(_scored(c) for c in rest))
     if errors:
         lines.append("⚠️ No data for: " + ", ".join(errors))
     lines.append(f"Not financial advice. Full report and backtest: {report_url()}")
