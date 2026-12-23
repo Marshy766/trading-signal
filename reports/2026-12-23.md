@@ -136,6 +136,7 @@ Signals from daily-candle technical analysis. They are probabilities, not certai
 | WMT | 121.66 | -20 | 42 | 21 | score -20 is inside the ±50 no-trade zone |
 | BA | 161.18 | -29 | 47 | 31 | score -29 is inside the ±50 no-trade zone |
 | KO | 92.78 | -4 | 40 | 22 | score -4 is inside the ±50 no-trade zone |
+| ANT | 148.50 | - | 72 | - | not enough history yet: 22 of 221 trading days |
 
 ## Backtest: how these exact rules did in the past
 
@@ -179,6 +180,7 @@ Entry at the next open, stop/target fixed at signal time, stop assumed hit first
 | BA | 2021-11→2026-12 | 21 | 38.1% | -0.08 | 0.88 | -1.7% | -8.7% | -27.6% | -50.3% | 25.7% |
 | DIS | 2021-11→2026-12 | 17 | 47.1% | +0.46 | 1.93 | +8.5% | -4.3% | -26.1% | -54.7% | 19.1% |
 | KO | 2021-11→2026-12 | 37 | 37.8% | -0.02 | 0.97 | -1.0% | -7.8% | +64.5% | -20.9% | 44.9% |
+| ANT | too new | 0 | - | - | - | - | - | - | - | - |
 
 All assets pooled: 1453 trades, 43% win rate, +0.17R average per trade, profit factor 1.31. Longs: 1216 trades, 42% win, +0.18R. Shorts: 237 trades, 46% win, +0.16R.
 
