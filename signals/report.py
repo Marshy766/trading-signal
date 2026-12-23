@@ -209,17 +209,49 @@ def notify(text: str) -> tuple[list, bool]:
     status = []
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if token and chat:
-        body = urllib.parse.urlencode({"chat_id": chat, "text": text[:4000], "disable_web_page_preview": "true"}).encode()
-        status.append(
-            "telegram: " + _post(f"https://api.telegram.org/bot{token}/sendMessage", body, "application/x-www-form-urlencoded")
-        )
+        url = f"https://api.telegram.org/bot{token}/sendMessage"
+        bodies = [
+            urllib.parse.urlencode({"chat_id": chat, "text": part, "disable_web_page_preview": "true"}).encode()
+            for part in split_message(text, 4000)
+        ]
+        status.append("telegram: " + _post_all(url, bodies, "application/x-www-form-urlencoded"))
     hook = os.environ.get("DISCORD_WEBHOOK_URL")
     if hook:
-        body = json.dumps({"content": text[:1990]}).encode()
-        status.append("discord: " + _post(hook, body, "application/json"))
+        bodies = [json.dumps({"content": part}).encode() for part in split_message(text, 1990)]
+        status.append("discord: " + _post_all(hook, bodies, "application/json"))
     if not status:
         status.append("no TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID or DISCORD_WEBHOOK_URL set: nothing sent")
     return status, all(" sent " in f" {line} " for line in status if line.startswith(("telegram", "discord")))
+
+
+def split_message(text: str, limit: int) -> list:
+    """Split text into parts of at most `limit` characters, breaking between lines where possible."""
+    parts, current = [], ""
+    for line in text.split("\n"):
+        while len(line) > limit:  # a single overlong line: hard-cut it
+            if current:
+                parts.append(current)
+                current = ""
+            parts.append(line[:limit])
+            line = line[limit:]
+        candidate = f"{current}\n{line}" if current else line
+        if len(candidate) > limit:
+            parts.append(current)
+            current = line
+        else:
+            current = candidate
+    if current:
+        parts.append(current)
+    return parts
+
+
+def _post_all(url: str, bodies: list, content_type: str) -> str:
+    """Send the parts in order and stop at the first failure."""
+    for i, body in enumerate(bodies):
+        result = _post(url, body, content_type)
+        if not result.startswith("sent"):
+            return result if len(bodies) == 1 else f"{result} on part {i + 1} of {len(bodies)}"
+    return result if len(bodies) == 1 else f"{result} x{len(bodies)} parts"
 
 
 def _post(url: str, body: bytes, content_type: str) -> str:

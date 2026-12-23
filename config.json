@@ -1,6 +1,10 @@
 {
   "crypto": ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE"],
-  "stocks": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD"],
+  "stocks": [
+    "SPY", "QQQ", "AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD",
+    "AMT", "AVGO", "NFLX", "PLTR", "COIN", "MSTR", "ORCL", "CRM", "INTC", "MU",
+    "JPM", "V", "LLY", "UNH", "XOM", "COST", "WMT", "BA", "DIS", "KO"
+  ],
   "history_years": 6,
   "fee_pct_crypto": 0.10,
   "fee_pct_stock": 0.05,

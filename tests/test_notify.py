@@ -95,3 +95,27 @@ def test_short_text_has_call_errors_and_link(monkeypatch):
     assert "🟢 BTC LONG @ 100.00 (max 101.00) | SL 95.00 | TP1 110.00 | TP2 115.00 | score +72" in text
     assert "⚠️ No data for: SOL" in text
     assert text.endswith("https://github.com/me/bot/blob/main/reports/latest.md")
+
+
+def test_split_message_keeps_lines_whole():
+    lines = [f"line {i:03d} " + "x" * 40 for i in range(200)]
+    text = "\n".join(lines)
+    parts = report.split_message(text, 4000)
+    assert len(parts) > 1
+    assert all(len(p) <= 4000 for p in parts)
+    assert "\n".join(parts) == text
+
+
+def test_split_message_hard_cuts_overlong_line():
+    parts = report.split_message("a" * 25, 10)
+    assert parts == ["a" * 10, "a" * 10, "a" * 5]
+
+
+def test_long_message_is_sent_in_parts(sent, monkeypatch):
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "123:abc")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "42")
+    text = "\n".join("y" * 90 for _ in range(100))  # about 9,100 characters
+    status, ok = report.notify(text)
+    assert ok and status == ["telegram: sent (200) x3 parts"]
+    texts = [urllib.parse.parse_qs(r.data.decode())["text"][0] for r in sent]
+    assert "\n".join(texts) == text
