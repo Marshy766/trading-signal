@@ -1,4 +1,4 @@
-# Daily signals for 2026-12-27
+# Daily signals for 2026-12-28
 
 Signals from daily-candle technical analysis. They are probabilities, not certainties, and this is not financial advice. Check the backtest section before trusting any call. Risk a fixed small amount per trade: position size = account × 1% ÷ (entry − stop).
 
@@ -13,28 +13,18 @@ Signals from daily-candle technical analysis. They are probabilities, not certai
 | **DIS** | 🟢 LONG | +85 | 136.27 | 137.66 | 130.71 | 147.40 | 152.96 | 4.1% | 47% win, +0.46R avg, 17 trades (small sample) |
 | **AVGO** | 🟢 LONG | +72 | 398.38 | 407.16 | 366.00 | 463.15 | 495.53 | 8.1% | 43% win, +0.39R avg, 44 trades |
 | **XOM** | 🟢 LONG | +60 | 160.16 | 161.83 | 156.00 | 168.47 | 172.63 | 2.6% | 38% win, +0.00R avg, 40 trades |
+| **DOGE** | 🔴 SHORT | -57 | 0.0480 | 0.0465 | 0.0517 | 0.0408 | 0.0371 | 7.6% | 58% win, +0.35R avg, 45 trades |
 | **SPY** | 🟢 LONG | +53 | 740.23 | 746.17 | 716.47 | 787.75 | 811.52 | 3.2% | 38% win, +0.21R avg, 42 trades |
-| **DOGE** | 🔴 SHORT | -52 | 0.0489 | 0.0474 | 0.0532 | 0.0403 | 0.0360 | 8.8% | 58% win, +0.35R avg, 45 trades |
-| **SOL** | 🔴 SHORT | -50 | 59.98 | 58.13 | 67.39 | 45.16 | 37.75 | 12.3% | 46% win, +0.17R avg, 35 trades |
 
 ## Why
 
-**SOL** closed at 59.98 on 2026-12-26. RSI 45, ADX 26, daily range (ATR) 6.2%.
-- price below the 200-day SMA (85.00)
-- 50-day EMA below 200-day SMA (death-cross regime)
-- MACD histogram positive and falling
-- OBV below its 20-day average (volume favours sellers)
-- support at 52.97 sits before target 1
-- stop placed 2 ATR above entry
-- support: 52.97, 52.00; resistance: 60.13, 63.27
-
-**DOGE** closed at 0.0489 on 2026-12-26. RSI 45, ADX 25, daily range (ATR) 6.3%.
-- price below the 200-day SMA (0.0739)
+**DOGE** closed at 0.0480 on 2026-12-27. RSI 43, ADX 24, daily range (ATR) 6.2%.
+- price below the 200-day SMA (0.0737)
 - 50-day EMA below 200-day SMA (death-cross regime)
 - MACD histogram positive and falling
 - OBV below its 20-day average (volume favours sellers)
 - support at 0.0467 sits before target 1
-- stop placed above swing high 0.0526
+- stop placed above swing high 0.0511
 - support: 0.0467, 0.0426; resistance: 0.0508, 0.0511
 
 **SPY** closed at 740.23 on 2026-12-24. RSI 57, ADX 25, daily range (ATR) 1.6%.
@@ -115,10 +105,11 @@ Signals from daily-candle technical analysis. They are probabilities, not certai
 
 | Asset | Close | Score | RSI | ADX | Reason |
 |---|---|---|---|---|---|
-| BTC | 49,346 | -19 | 48 | 33 | score -19 is inside the ±50 no-trade zone |
-| ETH | 1,580 | +0 | 52 | 26 | score +0 is inside the ±50 no-trade zone |
-| BNB | 467.20 | -18 | 46 | 37 | score -18 is inside the ±50 no-trade zone |
-| XRP | 0.8047 | -6 | 47 | 26 | score -6 is inside the ±50 no-trade zone |
+| BTC | 49,282 | -25 | 48 | 30 | score -25 is inside the ±50 no-trade zone |
+| ETH | 1,579 | -20 | 52 | 24 | score -20 is inside the ±50 no-trade zone |
+| SOL | 59.79 | -31 | 45 | 24 | score -31 is inside the ±50 no-trade zone |
+| BNB | 464.30 | -25 | 45 | 35 | score -25 is inside the ±50 no-trade zone |
+| XRP | 0.7895 | -13 | 44 | 24 | score -13 is inside the ±50 no-trade zone |
 | QQQ | 680.84 | +33 | 57 | 19 | score +33 is inside the ±50 no-trade zone |
 | AAPL | 345.67 | +36 | 53 | 16 | score +36 is inside the ±50 no-trade zone |
 | MSFT | 466.63 | +33 | 50 | 23 | score +33 is inside the ±50 no-trade zone |
@@ -149,12 +140,12 @@ Entry at the next open, stop/target fixed at signal time, stop assumed hit first
 
 | Asset | Period | Trades | Win rate | Avg R | Profit factor | Strategy return | Strategy max DD | Buy & hold return | B&H max DD | Time in market |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BTC | 2021-08→2026-12 | 82 | 43.9% | +0.17 | 1.33 | +13.8% | -10.2% | +24.2% | -76.6% | 60.5% |
-| ETH | 2021-08→2026-12 | 75 | 49.3% | +0.21 | 1.46 | +16.0% | -6.2% | -42.0% | -79.3% | 62.8% |
-| SOL | 2021-08→2026-12 | 77 | 45.5% | +0.22 | 1.45 | +17.9% | -7.9% | +67.7% | -96.3% | 57.9% |
-| BNB | 2021-08→2026-12 | 87 | 37.9% | +0.05 | 1.09 | +3.8% | -12.3% | +39.6% | -69.9% | 59.0% |
-| XRP | 2021-08→2026-12 | 76 | 35.5% | -0.06 | 0.89 | -5.5% | -18.3% | +10.1% | -79.3% | 56.2% |
-| DOGE | 2021-08→2026-12 | 78 | 43.6% | +0.10 | 1.21 | +7.8% | -9.5% | -75.7% | -90.6% | 64.8% |
+| BTC | 2021-08→2026-12 | 82 | 43.9% | +0.17 | 1.33 | +13.8% | -10.2% | +20.6% | -76.6% | 60.5% |
+| ETH | 2021-08→2026-12 | 75 | 49.3% | +0.21 | 1.46 | +16.0% | -6.2% | -44.1% | -79.3% | 62.7% |
+| SOL | 2021-08→2026-12 | 77 | 45.5% | +0.22 | 1.45 | +17.9% | -7.9% | +60.1% | -96.3% | 57.9% |
+| BNB | 2021-08→2026-12 | 87 | 37.9% | +0.05 | 1.09 | +3.8% | -12.3% | +37.4% | -69.9% | 59.0% |
+| XRP | 2021-08→2026-12 | 76 | 35.5% | -0.06 | 0.89 | -5.4% | -18.3% | +7.8% | -79.3% | 56.2% |
+| DOGE | 2021-08→2026-12 | 78 | 43.6% | +0.10 | 1.21 | +8.0% | -9.5% | -76.1% | -90.6% | 64.8% |
 | SPY | 2021-11→2026-12 | 42 | 38.1% | +0.21 | 1.34 | +6.3% | -8.0% | +59.1% | -25.4% | 49.2% |
 | QQQ | 2021-11→2026-12 | 38 | 50.0% | +0.41 | 1.83 | +16.2% | -4.7% | +73.4% | -35.6% | 42.6% |
 | AAPL | 2021-11→2026-12 | 39 | 41.0% | +0.42 | 1.72 | +14.0% | -6.2% | +132.1% | -33.4% | 46.9% |
